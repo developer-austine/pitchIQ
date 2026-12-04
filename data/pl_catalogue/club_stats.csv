@@ -1,0 +1,2442 @@
+team,club_id,source,metric,value,opta_team_id,fetched_at
+Arsenal,1,opta,attack_goals,19.0,3,2026-12-02
+Arsenal,1,opta,attack_goals_in_box_perc,84.211,3,2026-12-02
+Arsenal,1,opta,attack_goals_vs_xg,-0.56,3,2026-12-02
+Arsenal,1,opta,attack_misc_dfk,3.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_dfk_goals,0.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_fast_break_goals,2.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_fast_break_shots,12.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_headed_goals,2.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_headed_shots,26.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_hit_woodwork,3.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_offsides,41.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_pen_goals,1.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_pens,1.0,3,2026-12-02
+Arsenal,1,opta,attack_misc_tch_in_box,391.0,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_goals_in_box_perc,83.3333,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_goals_vs_xg,-0.77,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_np_goals,18.0,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_np_shots,163.0,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_np_sot,56.0,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_shot_conv,11.0429,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_shots_in_box_perc,69.3252,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_team_np_xG,18.77,3,2026-12-02
+Arsenal,1,opta,attack_non_pen_xg_per_shot,0.115,3,2026-12-02
+Arsenal,1,opta,attack_set_piece_sp_goals,2.0,3,2026-12-02
+Arsenal,1,opta,attack_set_piece_sp_shots,40.0,3,2026-12-02
+Arsenal,1,opta,attack_set_piece_team_sp_goal_perc,10.53,3,2026-12-02
+Arsenal,1,opta,attack_set_piece_team_sp_shot_perc,24.39,3,2026-12-02
+Arsenal,1,opta,attack_set_piece_team_sp_xG,3.89,3,2026-12-02
+Arsenal,1,opta,attack_set_piece_team_sp_xg_perc,19.9,3,2026-12-02
+Arsenal,1,opta,attack_shot_conv,11.5854,3,2026-12-02
+Arsenal,1,opta,attack_shots_in_box_perc,69.512,3,2026-12-02
+Arsenal,1,opta,attack_sot,57.0,3,2026-12-02
+Arsenal,1,opta,attack_total_shots,164.0,3,2026-12-02
+Arsenal,1,opta,attack_xg,19.56,3,2026-12-02
+Arsenal,1,opta,attack_xg_per_shot,0.119,3,2026-12-02
+Arsenal,1,opta,defending_goals_against,9.0,3,2026-12-02
+Arsenal,1,opta,defending_goals_in_box_perc_against,66.6667,3,2026-12-02
+Arsenal,1,opta,defending_goals_vs_xg_conceded,-1.35,3,2026-12-02
+Arsenal,1,opta,defending_misc_dfk_against,5.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_dfk_goals_against,0.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_fast_break_goals_against,2.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_fast_break_shots_against,16.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_headed_goals_against,1.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_headed_shots_against,20.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_offsides_provoked,15.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_opp_hit_woodwork,4.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_opp_tch_in_box,269.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_pen_goals_against,0.0,3,2026-12-02
+Arsenal,1,opta,defending_misc_pens_faced,1.0,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_goals_in_box_perc_against,55.5556,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_goals_vs_xg_against,-0.56,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_np_goals_against,9.0,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_np_shots_against,136.0,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_np_sot_against,33.0,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_shot_conv_against,6.6176,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_shots_in_box_perc_against,59.5588,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_team_np_xG_against,9.56,3,2026-12-02
+Arsenal,1,opta,defending_non_pen_xg_per_shot_against,0.07,3,2026-12-02
+Arsenal,1,opta,defending_set_piece_sp_goals_against,3.0,3,2026-12-02
+Arsenal,1,opta,defending_set_piece_sp_shots,43.0,3,2026-12-02
+Arsenal,1,opta,defending_set_piece_team_sp_goal_perc_against,33.33,3,2026-12-02
+Arsenal,1,opta,defending_set_piece_team_sp_shot_perc_against,31.39,3,2026-12-02
+Arsenal,1,opta,defending_set_piece_team_sp_xG_against,3.32,3,2026-12-02
+Arsenal,1,opta,defending_set_piece_team_sp_xg_perc_against,32.05,3,2026-12-02
+Arsenal,1,opta,defending_shot_conv_against,6.5693,3,2026-12-02
+Arsenal,1,opta,defending_shots_in_box_perc_against,59.854,3,2026-12-02
+Arsenal,1,opta,defending_sot_against,34.0,3,2026-12-02
+Arsenal,1,opta,defending_total_shots_against,137.0,3,2026-12-02
+Arsenal,1,opta,defending_xg_against,10.35,3,2026-12-02
+Arsenal,1,opta,defending_xg_per_shot_against,0.076,3,2026-12-02
+Arsenal,1,opta,misc_errors_lead_to_goal,2.0,3,2026-12-02
+Arsenal,1,opta,misc_errors_lead_to_shot,18.0,3,2026-12-02
+Arsenal,1,opta,misc_fouls_lost,119.0,3,2026-12-02
+Arsenal,1,opta,misc_fouls_won,188.0,3,2026-12-02
+Arsenal,1,opta,misc_opp_reds,1.0,3,2026-12-02
+Arsenal,1,opta,misc_opp_yellows,40.0,3,2026-12-02
+Arsenal,1,opta,misc_pens_conceded,1.0,3,2026-12-02
+Arsenal,1,opta,misc_pens_won,1.0,3,2026-12-02
+Arsenal,1,opta,misc_reds,0.0,3,2026-12-02
+Arsenal,1,opta,misc_subs_goals,3.0,3,2026-12-02
+Arsenal,1,opta,misc_subs_used,58.0,3,2026-12-02
+Arsenal,1,opta,misc_yellows,21.0,3,2026-12-02
+Arsenal,1,opta,possession_accuracy,85.8,3,2026-12-02
+Arsenal,1,opta,possession_aerial_duel_success_perc,49.35,3,2026-12-02
+Arsenal,1,opta,possession_backward_pass_perc,14.54,3,2026-12-02
+Arsenal,1,opta,possession_blocks,46.0,3,2026-12-02
+Arsenal,1,opta,possession_clearances,262.0,3,2026-12-02
+Arsenal,1,opta,possession_final_third_passes,2049.0,3,2026-12-02
+Arsenal,1,opta,possession_fwd_pass_perc,31.78,3,2026-12-02
+Arsenal,1,opta,possession_ground_duel_success_perc,53.93,3,2026-12-02
+Arsenal,1,opta,possession_interceptions,83.0,3,2026-12-02
+Arsenal,1,opta,possession_left_pass_perc,26.31,3,2026-12-02
+Arsenal,1,opta,possession_op_cross_accuracy_perc,22.96,3,2026-12-02
+Arsenal,1,opta,possession_op_crosses,135.0,3,2026-12-02
+Arsenal,1,opta,possession_passes,6126.0,3,2026-12-02
+Arsenal,1,opta,possession_pos_perc,59.92499987284342,3,2026-12-02
+Arsenal,1,opta,possession_rec,556.0,3,2026-12-02
+Arsenal,1,opta,possession_right_pass_perc,27.36,3,2026-12-02
+Arsenal,1,opta,possession_successful_final_third_passes,1608.0,3,2026-12-02
+Arsenal,1,opta,possession_successful_final_third_passes_perc,78.48,3,2026-12-02
+Arsenal,1,opta,possession_successful_long_balls_perc,41.29,3,2026-12-02
+Arsenal,1,opta,possession_successful_op_crosses,31.0,3,2026-12-02
+Arsenal,1,opta,possession_successful_pass,5256.0,3,2026-12-02
+Arsenal,1,opta,possession_through_balls,37.0,3,2026-12-02
+Arsenal,1,opta,possession_total_tackles,151.0,3,2026-12-02
+Arsenal,1,opta,sequences_build_up_goals,3.0,3,2026-12-02
+Arsenal,1,opta,sequences_build_ups,52.0,3,2026-12-02
+Arsenal,1,opta,sequences_defensive_actions,264.0,3,2026-12-02
+Arsenal,1,opta,sequences_direct_attack_goals,0.0,3,2026-12-02
+Arsenal,1,opta,sequences_direct_attacks,24.0,3,2026-12-02
+Arsenal,1,opta,sequences_direct_speed_for,1.78,3,2026-12-02
+Arsenal,1,opta,sequences_goal_ending_high_turnovers,1.0,3,2026-12-02
+Arsenal,1,opta,sequences_high_turnovers,65.0,3,2026-12-02
+Arsenal,1,opta,sequences_opposition_passes,2889.0,3,2026-12-02
+Arsenal,1,opta,sequences_passes_for,4.14,3,2026-12-02
+Arsenal,1,opta,sequences_ppda,10.9,3,2026-12-02
+Arsenal,1,opta,sequences_pressed_sequences,116.0,3,2026-12-02
+Arsenal,1,opta,sequences_seq_time_for,11.83,3,2026-12-02
+Arsenal,1,opta,sequences_shot_ending_high_turnovers,15.0,3,2026-12-02
+Arsenal,1,opta,sequences_shot_ending_hto_perc,23.077,3,2026-12-02
+Arsenal,1,opta,sequences_start_distance,38.9,3,2026-12-02
+Arsenal,1,opta,sequences_ten_plus_passes,168.0,3,2026-12-02
+Aston Villa,2,opta,attack_goals,16.0,7,2026-12-02
+Aston Villa,2,opta,attack_goals_in_box_perc,93.75,7,2026-12-02
+Aston Villa,2,opta,attack_goals_vs_xg,-1.06,7,2026-12-02
+Aston Villa,2,opta,attack_misc_dfk,3.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_dfk_goals,0.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_fast_break_goals,0.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_fast_break_shots,15.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_headed_goals,2.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_headed_shots,22.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_hit_woodwork,5.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_offsides,11.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_pen_goals,1.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_pens,2.0,7,2026-12-02
+Aston Villa,2,opta,attack_misc_tch_in_box,262.0,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_goals_in_box_perc,93.3333,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_goals_vs_xg,-0.48,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_np_goals,15.0,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_np_shots,157.0,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_np_sot,47.0,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_shot_conv,9.5541,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_shots_in_box_perc,66.242,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_team_np_xG,15.48,7,2026-12-02
+Aston Villa,2,opta,attack_non_pen_xg_per_shot,0.099,7,2026-12-02
+Aston Villa,2,opta,attack_set_piece_sp_goals,4.0,7,2026-12-02
+Aston Villa,2,opta,attack_set_piece_sp_shots,41.0,7,2026-12-02
+Aston Villa,2,opta,attack_set_piece_team_sp_goal_perc,25.0,7,2026-12-02
+Aston Villa,2,opta,attack_set_piece_team_sp_shot_perc,25.79,7,2026-12-02
+Aston Villa,2,opta,attack_set_piece_team_sp_xG,3.8,7,2026-12-02
+Aston Villa,2,opta,attack_set_piece_team_sp_xg_perc,22.28,7,2026-12-02
+Aston Villa,2,opta,attack_shot_conv,10.0629,7,2026-12-02
+Aston Villa,2,opta,attack_shots_in_box_perc,66.667,7,2026-12-02
+Aston Villa,2,opta,attack_sot,48.0,7,2026-12-02
+Aston Villa,2,opta,attack_total_shots,159.0,7,2026-12-02
+Aston Villa,2,opta,attack_xg,17.06,7,2026-12-02
+Aston Villa,2,opta,attack_xg_per_shot,0.107,7,2026-12-02
+Aston Villa,2,opta,defending_goals_against,19.0,7,2026-12-02
+Aston Villa,2,opta,defending_goals_in_box_perc_against,84.2105,7,2026-12-02
+Aston Villa,2,opta,defending_goals_vs_xg_conceded,-0.39,7,2026-12-02
+Aston Villa,2,opta,defending_misc_dfk_against,5.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_dfk_goals_against,0.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_fast_break_goals_against,0.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_fast_break_shots_against,16.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_headed_goals_against,5.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_headed_shots_against,32.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_offsides_provoked,45.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_opp_hit_woodwork,5.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_opp_tch_in_box,377.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_pen_goals_against,1.0,7,2026-12-02
+Aston Villa,2,opta,defending_misc_pens_faced,1.0,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_goals_in_box_perc_against,83.3333,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_goals_vs_xg_against,-0.61,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_np_goals_against,18.0,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_np_shots_against,186.0,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_np_sot_against,57.0,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_shot_conv_against,9.6774,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_shots_in_box_perc_against,65.5914,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_team_np_xG_against,18.61,7,2026-12-02
+Aston Villa,2,opta,defending_non_pen_xg_per_shot_against,0.1,7,2026-12-02
+Aston Villa,2,opta,defending_set_piece_sp_goals_against,4.0,7,2026-12-02
+Aston Villa,2,opta,defending_set_piece_sp_shots,51.0,7,2026-12-02
+Aston Villa,2,opta,defending_set_piece_team_sp_goal_perc_against,21.05,7,2026-12-02
+Aston Villa,2,opta,defending_set_piece_team_sp_shot_perc_against,27.27,7,2026-12-02
+Aston Villa,2,opta,defending_set_piece_team_sp_xG_against,3.85,7,2026-12-02
+Aston Villa,2,opta,defending_set_piece_team_sp_xg_perc_against,19.83,7,2026-12-02
+Aston Villa,2,opta,defending_shot_conv_against,10.1604,7,2026-12-02
+Aston Villa,2,opta,defending_shots_in_box_perc_against,65.7754,7,2026-12-02
+Aston Villa,2,opta,defending_sot_against,58.0,7,2026-12-02
+Aston Villa,2,opta,defending_total_shots_against,187.0,7,2026-12-02
+Aston Villa,2,opta,defending_xg_against,19.39,7,2026-12-02
+Aston Villa,2,opta,defending_xg_per_shot_against,0.104,7,2026-12-02
+Aston Villa,2,opta,misc_errors_lead_to_goal,4.0,7,2026-12-02
+Aston Villa,2,opta,misc_errors_lead_to_shot,18.0,7,2026-12-02
+Aston Villa,2,opta,misc_fouls_lost,133.0,7,2026-12-02
+Aston Villa,2,opta,misc_fouls_won,171.0,7,2026-12-02
+Aston Villa,2,opta,misc_opp_reds,0.0,7,2026-12-02
+Aston Villa,2,opta,misc_opp_yellows,34.0,7,2026-12-02
+Aston Villa,2,opta,misc_pens_conceded,1.0,7,2026-12-02
+Aston Villa,2,opta,misc_pens_won,2.0,7,2026-12-02
+Aston Villa,2,opta,misc_reds,1.0,7,2026-12-02
+Aston Villa,2,opta,misc_subs_goals,1.0,7,2026-12-02
+Aston Villa,2,opta,misc_subs_used,57.0,7,2026-12-02
+Aston Villa,2,opta,misc_yellows,27.0,7,2026-12-02
+Aston Villa,2,opta,possession_accuracy,84.42,7,2026-12-02
+Aston Villa,2,opta,possession_aerial_duel_success_perc,46.13,7,2026-12-02
+Aston Villa,2,opta,possession_backward_pass_perc,16.35,7,2026-12-02
+Aston Villa,2,opta,possession_blocks,44.0,7,2026-12-02
+Aston Villa,2,opta,possession_clearances,297.0,7,2026-12-02
+Aston Villa,2,opta,possession_final_third_passes,1453.0,7,2026-12-02
+Aston Villa,2,opta,possession_fwd_pass_perc,31.25,7,2026-12-02
+Aston Villa,2,opta,possession_ground_duel_success_perc,50.69,7,2026-12-02
+Aston Villa,2,opta,possession_interceptions,96.0,7,2026-12-02
+Aston Villa,2,opta,possession_left_pass_perc,25.0,7,2026-12-02
+Aston Villa,2,opta,possession_op_cross_accuracy_perc,22.22,7,2026-12-02
+Aston Villa,2,opta,possession_op_crosses,81.0,7,2026-12-02
+Aston Villa,2,opta,possession_passes,5303.0,7,2026-12-02
+Aston Villa,2,opta,possession_pos_perc,49.55833292007446,7,2026-12-02
+Aston Villa,2,opta,possession_rec,527.0,7,2026-12-02
+Aston Villa,2,opta,possession_right_pass_perc,27.4,7,2026-12-02
+Aston Villa,2,opta,possession_successful_final_third_passes,1064.0,7,2026-12-02
+Aston Villa,2,opta,possession_successful_final_third_passes_perc,73.23,7,2026-12-02
+Aston Villa,2,opta,possession_successful_long_balls_perc,42.34,7,2026-12-02
+Aston Villa,2,opta,possession_successful_op_crosses,18.0,7,2026-12-02
+Aston Villa,2,opta,possession_successful_pass,4477.0,7,2026-12-02
+Aston Villa,2,opta,possession_through_balls,30.0,7,2026-12-02
+Aston Villa,2,opta,possession_total_tackles,217.0,7,2026-12-02
+Aston Villa,2,opta,sequences_build_up_goals,2.0,7,2026-12-02
+Aston Villa,2,opta,sequences_build_ups,33.0,7,2026-12-02
+Aston Villa,2,opta,sequences_defensive_actions,268.0,7,2026-12-02
+Aston Villa,2,opta,sequences_direct_attack_goals,0.0,7,2026-12-02
+Aston Villa,2,opta,sequences_direct_attacks,17.0,7,2026-12-02
+Aston Villa,2,opta,sequences_direct_speed_for,1.74,7,2026-12-02
+Aston Villa,2,opta,sequences_goal_ending_high_turnovers,1.0,7,2026-12-02
+Aston Villa,2,opta,sequences_high_turnovers,78.0,7,2026-12-02
+Aston Villa,2,opta,sequences_opposition_passes,3518.0,7,2026-12-02
+Aston Villa,2,opta,sequences_passes_for,3.52,7,2026-12-02
+Aston Villa,2,opta,sequences_ppda,13.1,7,2026-12-02
+Aston Villa,2,opta,sequences_pressed_sequences,125.0,7,2026-12-02
+Aston Villa,2,opta,sequences_seq_time_for,10.44,7,2026-12-02
+Aston Villa,2,opta,sequences_shot_ending_high_turnovers,13.0,7,2026-12-02
+Aston Villa,2,opta,sequences_shot_ending_hto_perc,16.667,7,2026-12-02
+Aston Villa,2,opta,sequences_start_distance,39.1,7,2026-12-02
+Aston Villa,2,opta,sequences_ten_plus_passes,131.0,7,2026-12-02
+Bournemouth,3,opta,attack_goals,20.0,91,2026-12-02
+Bournemouth,3,opta,attack_goals_in_box_perc,85.0,91,2026-12-02
+Bournemouth,3,opta,attack_goals_vs_xg,-2.91,91,2026-12-02
+Bournemouth,3,opta,attack_misc_dfk,6.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_dfk_goals,0.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_fast_break_goals,2.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_fast_break_shots,16.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_headed_goals,1.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_headed_shots,25.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_hit_woodwork,2.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_offsides,18.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_pen_goals,0.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_pens,0.0,91,2026-12-02
+Bournemouth,3,opta,attack_misc_tch_in_box,279.0,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_goals_in_box_perc,85.0,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_goals_vs_xg,-2.91,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_np_goals,20.0,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_np_shots,172.0,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_np_sot,62.0,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_shot_conv,11.6279,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_shots_in_box_perc,65.1163,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_team_np_xG,22.91,91,2026-12-02
+Bournemouth,3,opta,attack_non_pen_xg_per_shot,0.133,91,2026-12-02
+Bournemouth,3,opta,attack_set_piece_sp_goals,2.0,91,2026-12-02
+Bournemouth,3,opta,attack_set_piece_sp_shots,37.0,91,2026-12-02
+Bournemouth,3,opta,attack_set_piece_team_sp_goal_perc,10.0,91,2026-12-02
+Bournemouth,3,opta,attack_set_piece_team_sp_shot_perc,21.51,91,2026-12-02
+Bournemouth,3,opta,attack_set_piece_team_sp_xG,4.69,91,2026-12-02
+Bournemouth,3,opta,attack_set_piece_team_sp_xg_perc,20.48,91,2026-12-02
+Bournemouth,3,opta,attack_shot_conv,11.6279,91,2026-12-02
+Bournemouth,3,opta,attack_shots_in_box_perc,65.116,91,2026-12-02
+Bournemouth,3,opta,attack_sot,62.0,91,2026-12-02
+Bournemouth,3,opta,attack_total_shots,172.0,91,2026-12-02
+Bournemouth,3,opta,attack_xg,22.91,91,2026-12-02
+Bournemouth,3,opta,attack_xg_per_shot,0.133,91,2026-12-02
+Bournemouth,3,opta,defending_goals_against,15.0,91,2026-12-02
+Bournemouth,3,opta,defending_goals_in_box_perc_against,80.0,91,2026-12-02
+Bournemouth,3,opta,defending_goals_vs_xg_conceded,0.01,91,2026-12-02
+Bournemouth,3,opta,defending_misc_dfk_against,9.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_dfk_goals_against,1.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_fast_break_goals_against,0.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_fast_break_shots_against,7.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_headed_goals_against,2.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_headed_shots_against,24.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_offsides_provoked,17.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_opp_hit_woodwork,0.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_opp_tch_in_box,262.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_pen_goals_against,2.0,91,2026-12-02
+Bournemouth,3,opta,defending_misc_pens_faced,2.0,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_goals_in_box_perc_against,76.9231,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_goals_vs_xg_against,-0.42,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_np_goals_against,13.0,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_np_shots_against,128.0,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_np_sot_against,36.0,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_shot_conv_against,10.1563,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_shots_in_box_perc_against,57.0313,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_team_np_xG_against,13.42,91,2026-12-02
+Bournemouth,3,opta,defending_non_pen_xg_per_shot_against,0.105,91,2026-12-02
+Bournemouth,3,opta,defending_set_piece_sp_goals_against,4.0,91,2026-12-02
+Bournemouth,3,opta,defending_set_piece_sp_shots,44.0,91,2026-12-02
+Bournemouth,3,opta,defending_set_piece_team_sp_goal_perc_against,26.67,91,2026-12-02
+Bournemouth,3,opta,defending_set_piece_team_sp_shot_perc_against,33.85,91,2026-12-02
+Bournemouth,3,opta,defending_set_piece_team_sp_xG_against,4.41,91,2026-12-02
+Bournemouth,3,opta,defending_set_piece_team_sp_xg_perc_against,29.39,91,2026-12-02
+Bournemouth,3,opta,defending_shot_conv_against,11.5385,91,2026-12-02
+Bournemouth,3,opta,defending_shots_in_box_perc_against,57.6923,91,2026-12-02
+Bournemouth,3,opta,defending_sot_against,38.0,91,2026-12-02
+Bournemouth,3,opta,defending_total_shots_against,130.0,91,2026-12-02
+Bournemouth,3,opta,defending_xg_against,14.99,91,2026-12-02
+Bournemouth,3,opta,defending_xg_per_shot_against,0.115,91,2026-12-02
+Bournemouth,3,opta,misc_errors_lead_to_goal,2.0,91,2026-12-02
+Bournemouth,3,opta,misc_errors_lead_to_shot,6.0,91,2026-12-02
+Bournemouth,3,opta,misc_fouls_lost,162.0,91,2026-12-02
+Bournemouth,3,opta,misc_fouls_won,143.0,91,2026-12-02
+Bournemouth,3,opta,misc_opp_reds,1.0,91,2026-12-02
+Bournemouth,3,opta,misc_opp_yellows,23.0,91,2026-12-02
+Bournemouth,3,opta,misc_pens_conceded,2.0,91,2026-12-02
+Bournemouth,3,opta,misc_pens_won,0.0,91,2026-12-02
+Bournemouth,3,opta,misc_reds,1.0,91,2026-12-02
+Bournemouth,3,opta,misc_subs_goals,2.0,91,2026-12-02
+Bournemouth,3,opta,misc_subs_used,58.0,91,2026-12-02
+Bournemouth,3,opta,misc_yellows,31.0,91,2026-12-02
+Bournemouth,3,opta,possession_accuracy,79.52,91,2026-12-02
+Bournemouth,3,opta,possession_aerial_duel_success_perc,48.38,91,2026-12-02
+Bournemouth,3,opta,possession_backward_pass_perc,17.22,91,2026-12-02
+Bournemouth,3,opta,possession_blocks,41.0,91,2026-12-02
+Bournemouth,3,opta,possession_clearances,333.0,91,2026-12-02
+Bournemouth,3,opta,possession_final_third_passes,1503.0,91,2026-12-02
+Bournemouth,3,opta,possession_fwd_pass_perc,35.53,91,2026-12-02
+Bournemouth,3,opta,possession_ground_duel_success_perc,47.95,91,2026-12-02
+Bournemouth,3,opta,possession_interceptions,142.0,91,2026-12-02
+Bournemouth,3,opta,possession_left_pass_perc,23.17,91,2026-12-02
+Bournemouth,3,opta,possession_op_cross_accuracy_perc,18.84,91,2026-12-02
+Bournemouth,3,opta,possession_op_crosses,138.0,91,2026-12-02
+Bournemouth,3,opta,possession_passes,5162.0,91,2026-12-02
+Bournemouth,3,opta,possession_pos_perc,48.083333015441895,91,2026-12-02
+Bournemouth,3,opta,possession_rec,616.0,91,2026-12-02
+Bournemouth,3,opta,possession_right_pass_perc,24.08,91,2026-12-02
+Bournemouth,3,opta,possession_successful_final_third_passes,1023.0,91,2026-12-02
+Bournemouth,3,opta,possession_successful_final_third_passes_perc,68.06,91,2026-12-02
+Bournemouth,3,opta,possession_successful_long_balls_perc,41.63,91,2026-12-02
+Bournemouth,3,opta,possession_successful_op_crosses,26.0,91,2026-12-02
+Bournemouth,3,opta,possession_successful_pass,4105.0,91,2026-12-02
+Bournemouth,3,opta,possession_through_balls,19.0,91,2026-12-02
+Bournemouth,3,opta,possession_total_tackles,188.0,91,2026-12-02
+Bournemouth,3,opta,sequences_build_up_goals,1.0,91,2026-12-02
+Bournemouth,3,opta,sequences_build_ups,23.0,91,2026-12-02
+Bournemouth,3,opta,sequences_defensive_actions,369.0,91,2026-12-02
+Bournemouth,3,opta,sequences_direct_attack_goals,2.0,91,2026-12-02
+Bournemouth,3,opta,sequences_direct_attacks,22.0,91,2026-12-02
+Bournemouth,3,opta,sequences_direct_speed_for,1.72,91,2026-12-02
+Bournemouth,3,opta,sequences_goal_ending_high_turnovers,4.0,91,2026-12-02
+Bournemouth,3,opta,sequences_high_turnovers,100.0,91,2026-12-02
+Bournemouth,3,opta,sequences_opposition_passes,4331.0,91,2026-12-02
+Bournemouth,3,opta,sequences_passes_for,3.2,91,2026-12-02
+Bournemouth,3,opta,sequences_ppda,11.7,91,2026-12-02
+Bournemouth,3,opta,sequences_pressed_sequences,154.0,91,2026-12-02
+Bournemouth,3,opta,sequences_seq_time_for,8.43,91,2026-12-02
+Bournemouth,3,opta,sequences_shot_ending_high_turnovers,23.0,91,2026-12-02
+Bournemouth,3,opta,sequences_shot_ending_hto_perc,23.0,91,2026-12-02
+Bournemouth,3,opta,sequences_start_distance,43.2,91,2026-12-02
+Bournemouth,3,opta,sequences_ten_plus_passes,105.0,91,2026-12-02
+Brentford,4,opta,attack_goals,24.0,94,2026-12-02
+Brentford,4,opta,attack_goals_in_box_perc,87.5,94,2026-12-02
+Brentford,4,opta,attack_goals_vs_xg,4.37,94,2026-12-02
+Brentford,4,opta,attack_misc_dfk,5.0,94,2026-12-02
+Brentford,4,opta,attack_misc_dfk_goals,0.0,94,2026-12-02
+Brentford,4,opta,attack_misc_fast_break_goals,2.0,94,2026-12-02
+Brentford,4,opta,attack_misc_fast_break_shots,14.0,94,2026-12-02
+Brentford,4,opta,attack_misc_headed_goals,3.0,94,2026-12-02
+Brentford,4,opta,attack_misc_headed_shots,42.0,94,2026-12-02
+Brentford,4,opta,attack_misc_hit_woodwork,2.0,94,2026-12-02
+Brentford,4,opta,attack_misc_offsides,18.0,94,2026-12-02
+Brentford,4,opta,attack_misc_pen_goals,0.0,94,2026-12-02
+Brentford,4,opta,attack_misc_pens,1.0,94,2026-12-02
+Brentford,4,opta,attack_misc_tch_in_box,338.0,94,2026-12-02
+Brentford,4,opta,attack_non_pen_goals_in_box_perc,87.5,94,2026-12-02
+Brentford,4,opta,attack_non_pen_goals_vs_xg,5.16,94,2026-12-02
+Brentford,4,opta,attack_non_pen_np_goals,24.0,94,2026-12-02
+Brentford,4,opta,attack_non_pen_np_shots,163.0,94,2026-12-02
+Brentford,4,opta,attack_non_pen_np_sot,47.0,94,2026-12-02
+Brentford,4,opta,attack_non_pen_shot_conv,14.7239,94,2026-12-02
+Brentford,4,opta,attack_non_pen_shots_in_box_perc,75.4601,94,2026-12-02
+Brentford,4,opta,attack_non_pen_team_np_xG,18.84,94,2026-12-02
+Brentford,4,opta,attack_non_pen_xg_per_shot,0.116,94,2026-12-02
+Brentford,4,opta,attack_set_piece_sp_goals,6.0,94,2026-12-02
+Brentford,4,opta,attack_set_piece_sp_shots,60.0,94,2026-12-02
+Brentford,4,opta,attack_set_piece_team_sp_goal_perc,25.0,94,2026-12-02
+Brentford,4,opta,attack_set_piece_team_sp_shot_perc,36.59,94,2026-12-02
+Brentford,4,opta,attack_set_piece_team_sp_xG,6.77,94,2026-12-02
+Brentford,4,opta,attack_set_piece_team_sp_xg_perc,34.49,94,2026-12-02
+Brentford,4,opta,attack_shot_conv,14.6341,94,2026-12-02
+Brentford,4,opta,attack_shots_in_box_perc,75.61,94,2026-12-02
+Brentford,4,opta,attack_sot,47.0,94,2026-12-02
+Brentford,4,opta,attack_total_shots,164.0,94,2026-12-02
+Brentford,4,opta,attack_xg,19.63,94,2026-12-02
+Brentford,4,opta,attack_xg_per_shot,0.12,94,2026-12-02
+Brentford,4,opta,defending_goals_against,11.0,94,2026-12-02
+Brentford,4,opta,defending_goals_in_box_perc_against,90.9091,94,2026-12-02
+Brentford,4,opta,defending_goals_vs_xg_conceded,-6.38,94,2026-12-02
+Brentford,4,opta,defending_misc_dfk_against,11.0,94,2026-12-02
+Brentford,4,opta,defending_misc_dfk_goals_against,0.0,94,2026-12-02
+Brentford,4,opta,defending_misc_fast_break_goals_against,1.0,94,2026-12-02
+Brentford,4,opta,defending_misc_fast_break_shots_against,12.0,94,2026-12-02
+Brentford,4,opta,defending_misc_headed_goals_against,0.0,94,2026-12-02
+Brentford,4,opta,defending_misc_headed_shots_against,23.0,94,2026-12-02
+Brentford,4,opta,defending_misc_offsides_provoked,21.0,94,2026-12-02
+Brentford,4,opta,defending_misc_opp_hit_woodwork,4.0,94,2026-12-02
+Brentford,4,opta,defending_misc_opp_tch_in_box,332.0,94,2026-12-02
+Brentford,4,opta,defending_misc_pen_goals_against,3.0,94,2026-12-02
+Brentford,4,opta,defending_misc_pens_faced,3.0,94,2026-12-02
+Brentford,4,opta,defending_non_pen_goals_in_box_perc_against,87.5,94,2026-12-02
+Brentford,4,opta,defending_non_pen_goals_vs_xg_against,-7.02,94,2026-12-02
+Brentford,4,opta,defending_non_pen_np_goals_against,8.0,94,2026-12-02
+Brentford,4,opta,defending_non_pen_np_shots_against,181.0,94,2026-12-02
+Brentford,4,opta,defending_non_pen_np_sot_against,51.0,94,2026-12-02
+Brentford,4,opta,defending_non_pen_shot_conv_against,4.4199,94,2026-12-02
+Brentford,4,opta,defending_non_pen_shots_in_box_perc_against,58.5635,94,2026-12-02
+Brentford,4,opta,defending_non_pen_team_np_xG_against,15.02,94,2026-12-02
+Brentford,4,opta,defending_non_pen_xg_per_shot_against,0.083,94,2026-12-02
+Brentford,4,opta,defending_set_piece_sp_goals_against,0.0,94,2026-12-02
+Brentford,4,opta,defending_set_piece_sp_shots,49.0,94,2026-12-02
+Brentford,4,opta,defending_set_piece_team_sp_goal_perc_against,0.0,94,2026-12-02
+Brentford,4,opta,defending_set_piece_team_sp_shot_perc_against,26.63,94,2026-12-02
+Brentford,4,opta,defending_set_piece_team_sp_xG_against,3.44,94,2026-12-02
+Brentford,4,opta,defending_set_piece_team_sp_xg_perc_against,19.82,94,2026-12-02
+Brentford,4,opta,defending_shot_conv_against,5.9783,94,2026-12-02
+Brentford,4,opta,defending_shots_in_box_perc_against,59.2391,94,2026-12-02
+Brentford,4,opta,defending_sot_against,54.0,94,2026-12-02
+Brentford,4,opta,defending_total_shots_against,184.0,94,2026-12-02
+Brentford,4,opta,defending_xg_against,17.38,94,2026-12-02
+Brentford,4,opta,defending_xg_per_shot_against,0.094,94,2026-12-02
+Brentford,4,opta,misc_errors_lead_to_goal,0.0,94,2026-12-02
+Brentford,4,opta,misc_errors_lead_to_shot,9.0,94,2026-12-02
+Brentford,4,opta,misc_fouls_lost,147.0,94,2026-12-02
+Brentford,4,opta,misc_fouls_won,121.0,94,2026-12-02
+Brentford,4,opta,misc_opp_reds,1.0,94,2026-12-02
+Brentford,4,opta,misc_opp_yellows,24.0,94,2026-12-02
+Brentford,4,opta,misc_pens_conceded,3.0,94,2026-12-02
+Brentford,4,opta,misc_pens_won,1.0,94,2026-12-02
+Brentford,4,opta,misc_reds,3.0,94,2026-12-02
+Brentford,4,opta,misc_subs_goals,3.0,94,2026-12-02
+Brentford,4,opta,misc_subs_used,56.0,94,2026-12-02
+Brentford,4,opta,misc_yellows,23.0,94,2026-12-02
+Brentford,4,opta,possession_accuracy,78.51,94,2026-12-02
+Brentford,4,opta,possession_aerial_duel_success_perc,49.43,94,2026-12-02
+Brentford,4,opta,possession_backward_pass_perc,14.79,94,2026-12-02
+Brentford,4,opta,possession_blocks,64.0,94,2026-12-02
+Brentford,4,opta,possession_clearances,337.0,94,2026-12-02
+Brentford,4,opta,possession_final_third_passes,1482.0,94,2026-12-02
+Brentford,4,opta,possession_fwd_pass_perc,38.33,94,2026-12-02
+Brentford,4,opta,possession_ground_duel_success_perc,45.28,94,2026-12-02
+Brentford,4,opta,possession_interceptions,139.0,94,2026-12-02
+Brentford,4,opta,possession_left_pass_perc,22.99,94,2026-12-02
+Brentford,4,opta,possession_op_cross_accuracy_perc,25.9,94,2026-12-02
+Brentford,4,opta,possession_op_crosses,166.0,94,2026-12-02
+Brentford,4,opta,possession_passes,4719.0,94,2026-12-02
+Brentford,4,opta,possession_pos_perc,45.95833396911621,94,2026-12-02
+Brentford,4,opta,possession_rec,620.0,94,2026-12-02
+Brentford,4,opta,possession_right_pass_perc,23.88,94,2026-12-02
+Brentford,4,opta,possession_successful_final_third_passes,1010.0,94,2026-12-02
+Brentford,4,opta,possession_successful_final_third_passes_perc,68.15,94,2026-12-02
+Brentford,4,opta,possession_successful_long_balls_perc,41.45,94,2026-12-02
+Brentford,4,opta,possession_successful_op_crosses,43.0,94,2026-12-02
+Brentford,4,opta,possession_successful_pass,3705.0,94,2026-12-02
+Brentford,4,opta,possession_through_balls,31.0,94,2026-12-02
+Brentford,4,opta,possession_total_tackles,180.0,94,2026-12-02
+Brentford,4,opta,sequences_build_up_goals,1.0,94,2026-12-02
+Brentford,4,opta,sequences_build_ups,19.0,94,2026-12-02
+Brentford,4,opta,sequences_defensive_actions,333.0,94,2026-12-02
+Brentford,4,opta,sequences_direct_attack_goals,0.0,94,2026-12-02
+Brentford,4,opta,sequences_direct_attacks,26.0,94,2026-12-02
+Brentford,4,opta,sequences_direct_speed_for,2.05,94,2026-12-02
+Brentford,4,opta,sequences_goal_ending_high_turnovers,2.0,94,2026-12-02
+Brentford,4,opta,sequences_high_turnovers,76.0,94,2026-12-02
+Brentford,4,opta,sequences_opposition_passes,3709.0,94,2026-12-02
+Brentford,4,opta,sequences_passes_for,2.94,94,2026-12-02
+Brentford,4,opta,sequences_ppda,11.1,94,2026-12-02
+Brentford,4,opta,sequences_pressed_sequences,130.0,94,2026-12-02
+Brentford,4,opta,sequences_seq_time_for,7.75,94,2026-12-02
+Brentford,4,opta,sequences_shot_ending_high_turnovers,13.0,94,2026-12-02
+Brentford,4,opta,sequences_shot_ending_hto_perc,17.105,94,2026-12-02
+Brentford,4,opta,sequences_start_distance,40.6,94,2026-12-02
+Brentford,4,opta,sequences_ten_plus_passes,87.0,94,2026-12-02
+Brighton,5,opta,attack_goals,26.0,36,2026-12-02
+Brighton,5,opta,attack_goals_in_box_perc,65.385,36,2026-12-02
+Brighton,5,opta,attack_goals_vs_xg,2.7,36,2026-12-02
+Brighton,5,opta,attack_misc_dfk,2.0,36,2026-12-02
+Brighton,5,opta,attack_misc_dfk_goals,0.0,36,2026-12-02
+Brighton,5,opta,attack_misc_fast_break_goals,3.0,36,2026-12-02
+Brighton,5,opta,attack_misc_fast_break_shots,18.0,36,2026-12-02
+Brighton,5,opta,attack_misc_headed_goals,4.0,36,2026-12-02
+Brighton,5,opta,attack_misc_headed_shots,29.0,36,2026-12-02
+Brighton,5,opta,attack_misc_hit_woodwork,7.0,36,2026-12-02
+Brighton,5,opta,attack_misc_offsides,22.0,36,2026-12-02
+Brighton,5,opta,attack_misc_pen_goals,2.0,36,2026-12-02
+Brighton,5,opta,attack_misc_pens,2.0,36,2026-12-02
+Brighton,5,opta,attack_misc_tch_in_box,356.0,36,2026-12-02
+Brighton,5,opta,attack_non_pen_goals_in_box_perc,62.5,36,2026-12-02
+Brighton,5,opta,attack_non_pen_goals_vs_xg,2.27,36,2026-12-02
+Brighton,5,opta,attack_non_pen_np_goals,24.0,36,2026-12-02
+Brighton,5,opta,attack_non_pen_np_shots,208.0,36,2026-12-02
+Brighton,5,opta,attack_non_pen_np_sot,66.0,36,2026-12-02
+Brighton,5,opta,attack_non_pen_shot_conv,11.5385,36,2026-12-02
+Brighton,5,opta,attack_non_pen_shots_in_box_perc,63.4615,36,2026-12-02
+Brighton,5,opta,attack_non_pen_team_np_xG,21.73,36,2026-12-02
+Brighton,5,opta,attack_non_pen_xg_per_shot,0.104,36,2026-12-02
+Brighton,5,opta,attack_set_piece_sp_goals,7.0,36,2026-12-02
+Brighton,5,opta,attack_set_piece_sp_shots,51.0,36,2026-12-02
+Brighton,5,opta,attack_set_piece_team_sp_goal_perc,26.92,36,2026-12-02
+Brighton,5,opta,attack_set_piece_team_sp_shot_perc,24.29,36,2026-12-02
+Brighton,5,opta,attack_set_piece_team_sp_xG,5.26,36,2026-12-02
+Brighton,5,opta,attack_set_piece_team_sp_xg_perc,22.56,36,2026-12-02
+Brighton,5,opta,attack_shot_conv,12.381,36,2026-12-02
+Brighton,5,opta,attack_shots_in_box_perc,63.81,36,2026-12-02
+Brighton,5,opta,attack_sot,68.0,36,2026-12-02
+Brighton,5,opta,attack_total_shots,210.0,36,2026-12-02
+Brighton,5,opta,attack_xg,23.3,36,2026-12-02
+Brighton,5,opta,attack_xg_per_shot,0.111,36,2026-12-02
+Brighton,5,opta,defending_goals_against,10.0,36,2026-12-02
+Brighton,5,opta,defending_goals_in_box_perc_against,80.0,36,2026-12-02
+Brighton,5,opta,defending_goals_vs_xg_conceded,-6.41,36,2026-12-02
+Brighton,5,opta,defending_misc_dfk_against,6.0,36,2026-12-02
+Brighton,5,opta,defending_misc_dfk_goals_against,0.0,36,2026-12-02
+Brighton,5,opta,defending_misc_fast_break_goals_against,3.0,36,2026-12-02
+Brighton,5,opta,defending_misc_fast_break_shots_against,12.0,36,2026-12-02
+Brighton,5,opta,defending_misc_headed_goals_against,0.0,36,2026-12-02
+Brighton,5,opta,defending_misc_headed_shots_against,28.0,36,2026-12-02
+Brighton,5,opta,defending_misc_offsides_provoked,30.0,36,2026-12-02
+Brighton,5,opta,defending_misc_opp_hit_woodwork,4.0,36,2026-12-02
+Brighton,5,opta,defending_misc_opp_tch_in_box,296.0,36,2026-12-02
+Brighton,5,opta,defending_misc_pen_goals_against,1.0,36,2026-12-02
+Brighton,5,opta,defending_misc_pens_faced,1.0,36,2026-12-02
+Brighton,5,opta,defending_non_pen_goals_in_box_perc_against,77.7778,36,2026-12-02
+Brighton,5,opta,defending_non_pen_goals_vs_xg_against,-6.62,36,2026-12-02
+Brighton,5,opta,defending_non_pen_np_goals_against,9.0,36,2026-12-02
+Brighton,5,opta,defending_non_pen_np_shots_against,130.0,36,2026-12-02
+Brighton,5,opta,defending_non_pen_np_sot_against,39.0,36,2026-12-02
+Brighton,5,opta,defending_non_pen_shot_conv_against,6.9231,36,2026-12-02
+Brighton,5,opta,defending_non_pen_shots_in_box_perc_against,76.1538,36,2026-12-02
+Brighton,5,opta,defending_non_pen_team_np_xG_against,15.62,36,2026-12-02
+Brighton,5,opta,defending_non_pen_xg_per_shot_against,0.12,36,2026-12-02
+Brighton,5,opta,defending_set_piece_sp_goals_against,4.0,36,2026-12-02
+Brighton,5,opta,defending_set_piece_sp_shots,49.0,36,2026-12-02
+Brighton,5,opta,defending_set_piece_team_sp_goal_perc_against,40.0,36,2026-12-02
+Brighton,5,opta,defending_set_piece_team_sp_shot_perc_against,37.4,36,2026-12-02
+Brighton,5,opta,defending_set_piece_team_sp_xG_against,5.82,36,2026-12-02
+Brighton,5,opta,defending_set_piece_team_sp_xg_perc_against,35.46,36,2026-12-02
+Brighton,5,opta,defending_shot_conv_against,7.6336,36,2026-12-02
+Brighton,5,opta,defending_shots_in_box_perc_against,76.3359,36,2026-12-02
+Brighton,5,opta,defending_sot_against,40.0,36,2026-12-02
+Brighton,5,opta,defending_total_shots_against,131.0,36,2026-12-02
+Brighton,5,opta,defending_xg_against,16.41,36,2026-12-02
+Brighton,5,opta,defending_xg_per_shot_against,0.125,36,2026-12-02
+Brighton,5,opta,misc_errors_lead_to_goal,4.0,36,2026-12-02
+Brighton,5,opta,misc_errors_lead_to_shot,14.0,36,2026-12-02
+Brighton,5,opta,misc_fouls_lost,150.0,36,2026-12-02
+Brighton,5,opta,misc_fouls_won,114.0,36,2026-12-02
+Brighton,5,opta,misc_opp_reds,3.0,36,2026-12-02
+Brighton,5,opta,misc_opp_yellows,17.0,36,2026-12-02
+Brighton,5,opta,misc_pens_conceded,1.0,36,2026-12-02
+Brighton,5,opta,misc_pens_won,2.0,36,2026-12-02
+Brighton,5,opta,misc_reds,2.0,36,2026-12-02
+Brighton,5,opta,misc_subs_goals,2.0,36,2026-12-02
+Brighton,5,opta,misc_subs_used,55.0,36,2026-12-02
+Brighton,5,opta,misc_yellows,29.0,36,2026-12-02
+Brighton,5,opta,possession_accuracy,84.4,36,2026-12-02
+Brighton,5,opta,possession_aerial_duel_success_perc,49.16,36,2026-12-02
+Brighton,5,opta,possession_backward_pass_perc,14.13,36,2026-12-02
+Brighton,5,opta,possession_blocks,39.0,36,2026-12-02
+Brighton,5,opta,possession_clearances,297.0,36,2026-12-02
+Brighton,5,opta,possession_final_third_passes,1832.0,36,2026-12-02
+Brighton,5,opta,possession_fwd_pass_perc,30.0,36,2026-12-02
+Brighton,5,opta,possession_ground_duel_success_perc,46.6,36,2026-12-02
+Brighton,5,opta,possession_interceptions,99.0,36,2026-12-02
+Brighton,5,opta,possession_left_pass_perc,28.28,36,2026-12-02
+Brighton,5,opta,possession_op_cross_accuracy_perc,20.3,36,2026-12-02
+Brighton,5,opta,possession_op_crosses,202.0,36,2026-12-02
+Brighton,5,opta,possession_passes,6277.0,36,2026-12-02
+Brighton,5,opta,possession_pos_perc,60.89999961853027,36,2026-12-02
+Brighton,5,opta,possession_rec,555.0,36,2026-12-02
+Brighton,5,opta,possession_right_pass_perc,27.59,36,2026-12-02
+Brighton,5,opta,possession_successful_final_third_passes,1350.0,36,2026-12-02
+Brighton,5,opta,possession_successful_final_third_passes_perc,73.69,36,2026-12-02
+Brighton,5,opta,possession_successful_long_balls_perc,53.43,36,2026-12-02
+Brighton,5,opta,possession_successful_op_crosses,41.0,36,2026-12-02
+Brighton,5,opta,possession_successful_pass,5298.0,36,2026-12-02
+Brighton,5,opta,possession_through_balls,21.0,36,2026-12-02
+Brighton,5,opta,possession_total_tackles,179.0,36,2026-12-02
+Brighton,5,opta,sequences_build_up_goals,2.0,36,2026-12-02
+Brighton,5,opta,sequences_build_ups,35.0,36,2026-12-02
+Brighton,5,opta,sequences_defensive_actions,374.0,36,2026-12-02
+Brighton,5,opta,sequences_direct_attack_goals,2.0,36,2026-12-02
+Brighton,5,opta,sequences_direct_attacks,16.0,36,2026-12-02
+Brighton,5,opta,sequences_direct_speed_for,1.9,36,2026-12-02
+Brighton,5,opta,sequences_goal_ending_high_turnovers,1.0,36,2026-12-02
+Brighton,5,opta,sequences_high_turnovers,123.0,36,2026-12-02
+Brighton,5,opta,sequences_opposition_passes,3144.0,36,2026-12-02
+Brighton,5,opta,sequences_passes_for,3.84,36,2026-12-02
+Brighton,5,opta,sequences_ppda,8.4,36,2026-12-02
+Brighton,5,opta,sequences_pressed_sequences,177.0,36,2026-12-02
+Brighton,5,opta,sequences_seq_time_for,10.21,36,2026-12-02
+Brighton,5,opta,sequences_shot_ending_high_turnovers,21.0,36,2026-12-02
+Brighton,5,opta,sequences_shot_ending_hto_perc,17.073,36,2026-12-02
+Brighton,5,opta,sequences_start_distance,45.6,36,2026-12-02
+Brighton,5,opta,sequences_ten_plus_passes,168.0,36,2026-12-02
+Chelsea,6,opta,attack_goals,22.0,8,2026-12-02
+Chelsea,6,opta,attack_goals_in_box_perc,81.818,8,2026-12-02
+Chelsea,6,opta,attack_goals_vs_xg,6.18,8,2026-12-02
+Chelsea,6,opta,attack_misc_dfk,10.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_dfk_goals,1.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_fast_break_goals,3.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_fast_break_shots,16.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_headed_goals,1.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_headed_shots,21.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_hit_woodwork,3.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_offsides,15.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_pen_goals,1.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_pens,1.0,8,2026-12-02
+Chelsea,6,opta,attack_misc_tch_in_box,308.0,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_goals_in_box_perc,80.9524,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_goals_vs_xg,5.97,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_np_goals,21.0,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_np_shots,158.0,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_np_sot,62.0,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_shot_conv,13.2911,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_shots_in_box_perc,63.2911,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_team_np_xG,15.03,8,2026-12-02
+Chelsea,6,opta,attack_non_pen_xg_per_shot,0.095,8,2026-12-02
+Chelsea,6,opta,attack_set_piece_sp_goals,6.0,8,2026-12-02
+Chelsea,6,opta,attack_set_piece_sp_shots,48.0,8,2026-12-02
+Chelsea,6,opta,attack_set_piece_team_sp_goal_perc,27.27,8,2026-12-02
+Chelsea,6,opta,attack_set_piece_team_sp_shot_perc,30.19,8,2026-12-02
+Chelsea,6,opta,attack_set_piece_team_sp_xG,3.36,8,2026-12-02
+Chelsea,6,opta,attack_set_piece_team_sp_xg_perc,21.22,8,2026-12-02
+Chelsea,6,opta,attack_shot_conv,13.8365,8,2026-12-02
+Chelsea,6,opta,attack_shots_in_box_perc,63.522,8,2026-12-02
+Chelsea,6,opta,attack_sot,63.0,8,2026-12-02
+Chelsea,6,opta,attack_total_shots,159.0,8,2026-12-02
+Chelsea,6,opta,attack_xg,15.82,8,2026-12-02
+Chelsea,6,opta,attack_xg_per_shot,0.099,8,2026-12-02
+Chelsea,6,opta,defending_goals_against,23.0,8,2026-12-02
+Chelsea,6,opta,defending_goals_in_box_perc_against,78.2609,8,2026-12-02
+Chelsea,6,opta,defending_goals_vs_xg_conceded,3.87,8,2026-12-02
+Chelsea,6,opta,defending_misc_dfk_against,3.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_dfk_goals_against,0.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_fast_break_goals_against,3.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_fast_break_shots_against,14.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_headed_goals_against,3.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_headed_shots_against,22.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_offsides_provoked,23.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_opp_hit_woodwork,2.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_opp_tch_in_box,277.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_pen_goals_against,3.0,8,2026-12-02
+Chelsea,6,opta,defending_misc_pens_faced,3.0,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_goals_in_box_perc_against,75.0,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_goals_vs_xg_against,3.24,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_np_goals_against,20.0,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_np_shots_against,151.0,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_np_sot_against,64.0,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_shot_conv_against,13.245,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_shots_in_box_perc_against,65.5629,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_team_np_xG_against,16.76,8,2026-12-02
+Chelsea,6,opta,defending_non_pen_xg_per_shot_against,0.111,8,2026-12-02
+Chelsea,6,opta,defending_set_piece_sp_goals_against,7.0,8,2026-12-02
+Chelsea,6,opta,defending_set_piece_sp_shots,43.0,8,2026-12-02
+Chelsea,6,opta,defending_set_piece_team_sp_goal_perc_against,30.43,8,2026-12-02
+Chelsea,6,opta,defending_set_piece_team_sp_shot_perc_against,27.92,8,2026-12-02
+Chelsea,6,opta,defending_set_piece_team_sp_xG_against,6.08,8,2026-12-02
+Chelsea,6,opta,defending_set_piece_team_sp_xg_perc_against,31.77,8,2026-12-02
+Chelsea,6,opta,defending_shot_conv_against,14.9351,8,2026-12-02
+Chelsea,6,opta,defending_shots_in_box_perc_against,66.2338,8,2026-12-02
+Chelsea,6,opta,defending_sot_against,67.0,8,2026-12-02
+Chelsea,6,opta,defending_total_shots_against,154.0,8,2026-12-02
+Chelsea,6,opta,defending_xg_against,19.13,8,2026-12-02
+Chelsea,6,opta,defending_xg_per_shot_against,0.124,8,2026-12-02
+Chelsea,6,opta,misc_errors_lead_to_goal,4.0,8,2026-12-02
+Chelsea,6,opta,misc_errors_lead_to_shot,19.0,8,2026-12-02
+Chelsea,6,opta,misc_fouls_lost,109.0,8,2026-12-02
+Chelsea,6,opta,misc_fouls_won,159.0,8,2026-12-02
+Chelsea,6,opta,misc_opp_reds,1.0,8,2026-12-02
+Chelsea,6,opta,misc_opp_yellows,38.0,8,2026-12-02
+Chelsea,6,opta,misc_pens_conceded,3.0,8,2026-12-02
+Chelsea,6,opta,misc_pens_won,1.0,8,2026-12-02
+Chelsea,6,opta,misc_reds,1.0,8,2026-12-02
+Chelsea,6,opta,misc_subs_goals,2.0,8,2026-12-02
+Chelsea,6,opta,misc_subs_used,55.0,8,2026-12-02
+Chelsea,6,opta,misc_yellows,24.0,8,2026-12-02
+Chelsea,6,opta,possession_accuracy,84.83,8,2026-12-02
+Chelsea,6,opta,possession_aerial_duel_success_perc,51.36,8,2026-12-02
+Chelsea,6,opta,possession_backward_pass_perc,15.71,8,2026-12-02
+Chelsea,6,opta,possession_blocks,40.0,8,2026-12-02
+Chelsea,6,opta,possession_clearances,269.0,8,2026-12-02
+Chelsea,6,opta,possession_final_third_passes,1474.0,8,2026-12-02
+Chelsea,6,opta,possession_fwd_pass_perc,31.19,8,2026-12-02
+Chelsea,6,opta,possession_ground_duel_success_perc,54.11,8,2026-12-02
+Chelsea,6,opta,possession_interceptions,116.0,8,2026-12-02
+Chelsea,6,opta,possession_left_pass_perc,26.22,8,2026-12-02
+Chelsea,6,opta,possession_op_cross_accuracy_perc,17.78,8,2026-12-02
+Chelsea,6,opta,possession_op_crosses,135.0,8,2026-12-02
+Chelsea,6,opta,possession_passes,5710.0,8,2026-12-02
+Chelsea,6,opta,possession_pos_perc,51.76666704813639,8,2026-12-02
+Chelsea,6,opta,possession_rec,568.0,8,2026-12-02
+Chelsea,6,opta,possession_right_pass_perc,26.88,8,2026-12-02
+Chelsea,6,opta,possession_successful_final_third_passes,1077.0,8,2026-12-02
+Chelsea,6,opta,possession_successful_final_third_passes_perc,73.07,8,2026-12-02
+Chelsea,6,opta,possession_successful_long_balls_perc,39.58,8,2026-12-02
+Chelsea,6,opta,possession_successful_op_crosses,24.0,8,2026-12-02
+Chelsea,6,opta,possession_successful_pass,4844.0,8,2026-12-02
+Chelsea,6,opta,possession_through_balls,13.0,8,2026-12-02
+Chelsea,6,opta,possession_total_tackles,197.0,8,2026-12-02
+Chelsea,6,opta,sequences_build_up_goals,1.0,8,2026-12-02
+Chelsea,6,opta,sequences_build_ups,30.0,8,2026-12-02
+Chelsea,6,opta,sequences_defensive_actions,289.0,8,2026-12-02
+Chelsea,6,opta,sequences_direct_attack_goals,3.0,8,2026-12-02
+Chelsea,6,opta,sequences_direct_attacks,19.0,8,2026-12-02
+Chelsea,6,opta,sequences_direct_speed_for,1.69,8,2026-12-02
+Chelsea,6,opta,sequences_goal_ending_high_turnovers,2.0,8,2026-12-02
+Chelsea,6,opta,sequences_high_turnovers,75.0,8,2026-12-02
+Chelsea,6,opta,sequences_opposition_passes,3969.0,8,2026-12-02
+Chelsea,6,opta,sequences_passes_for,3.77,8,2026-12-02
+Chelsea,6,opta,sequences_ppda,13.7,8,2026-12-02
+Chelsea,6,opta,sequences_pressed_sequences,126.0,8,2026-12-02
+Chelsea,6,opta,sequences_seq_time_for,10.43,8,2026-12-02
+Chelsea,6,opta,sequences_shot_ending_high_turnovers,15.0,8,2026-12-02
+Chelsea,6,opta,sequences_shot_ending_hto_perc,20.0,8,2026-12-02
+Chelsea,6,opta,sequences_start_distance,41.6,8,2026-12-02
+Chelsea,6,opta,sequences_ten_plus_passes,144.0,8,2026-12-02
+Coventry City,7,opta,attack_goals,13.0,9,2026-12-02
+Coventry City,7,opta,attack_goals_in_box_perc,61.538,9,2026-12-02
+Coventry City,7,opta,attack_goals_vs_xg,0.83,9,2026-12-02
+Coventry City,7,opta,attack_misc_dfk,4.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_dfk_goals,0.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_fast_break_goals,2.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_fast_break_shots,12.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_headed_goals,0.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_headed_shots,39.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_hit_woodwork,1.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_offsides,19.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_pen_goals,1.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_pens,1.0,9,2026-12-02
+Coventry City,7,opta,attack_misc_tch_in_box,224.0,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_goals_in_box_perc,58.3333,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_goals_vs_xg,0.61,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_np_goals,12.0,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_np_shots,130.0,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_np_sot,42.0,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_shot_conv,9.2308,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_shots_in_box_perc,63.0769,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_team_np_xG,11.39,9,2026-12-02
+Coventry City,7,opta,attack_non_pen_xg_per_shot,0.088,9,2026-12-02
+Coventry City,7,opta,attack_set_piece_sp_goals,1.0,9,2026-12-02
+Coventry City,7,opta,attack_set_piece_sp_shots,47.0,9,2026-12-02
+Coventry City,7,opta,attack_set_piece_team_sp_goal_perc,7.69,9,2026-12-02
+Coventry City,7,opta,attack_set_piece_team_sp_shot_perc,35.88,9,2026-12-02
+Coventry City,7,opta,attack_set_piece_team_sp_xG,3.44,9,2026-12-02
+Coventry City,7,opta,attack_set_piece_team_sp_xg_perc,28.27,9,2026-12-02
+Coventry City,7,opta,attack_shot_conv,9.9237,9,2026-12-02
+Coventry City,7,opta,attack_shots_in_box_perc,63.359,9,2026-12-02
+Coventry City,7,opta,attack_sot,43.0,9,2026-12-02
+Coventry City,7,opta,attack_total_shots,131.0,9,2026-12-02
+Coventry City,7,opta,attack_xg,12.17,9,2026-12-02
+Coventry City,7,opta,attack_xg_per_shot,0.093,9,2026-12-02
+Coventry City,7,opta,defending_goals_against,24.0,9,2026-12-02
+Coventry City,7,opta,defending_goals_in_box_perc_against,70.8333,9,2026-12-02
+Coventry City,7,opta,defending_goals_vs_xg_conceded,4.33,9,2026-12-02
+Coventry City,7,opta,defending_misc_dfk_against,1.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_dfk_goals_against,0.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_fast_break_goals_against,2.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_fast_break_shots_against,12.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_headed_goals_against,4.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_headed_shots_against,21.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_offsides_provoked,32.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_opp_hit_woodwork,2.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_opp_tch_in_box,354.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_pen_goals_against,2.0,9,2026-12-02
+Coventry City,7,opta,defending_misc_pens_faced,2.0,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_goals_in_box_perc_against,68.1818,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_goals_vs_xg_against,3.91,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_np_goals_against,22.0,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_np_shots_against,200.0,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_np_sot_against,54.0,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_shot_conv_against,11.0,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_shots_in_box_perc_against,66.0,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_team_np_xG_against,18.09,9,2026-12-02
+Coventry City,7,opta,defending_non_pen_xg_per_shot_against,0.09,9,2026-12-02
+Coventry City,7,opta,defending_set_piece_sp_goals_against,3.0,9,2026-12-02
+Coventry City,7,opta,defending_set_piece_sp_shots,49.0,9,2026-12-02
+Coventry City,7,opta,defending_set_piece_team_sp_goal_perc_against,12.5,9,2026-12-02
+Coventry City,7,opta,defending_set_piece_team_sp_shot_perc_against,24.26,9,2026-12-02
+Coventry City,7,opta,defending_set_piece_team_sp_xG_against,3.01,9,2026-12-02
+Coventry City,7,opta,defending_set_piece_team_sp_xg_perc_against,15.31,9,2026-12-02
+Coventry City,7,opta,defending_shot_conv_against,11.8812,9,2026-12-02
+Coventry City,7,opta,defending_shots_in_box_perc_against,66.3366,9,2026-12-02
+Coventry City,7,opta,defending_sot_against,56.0,9,2026-12-02
+Coventry City,7,opta,defending_total_shots_against,202.0,9,2026-12-02
+Coventry City,7,opta,defending_xg_against,19.67,9,2026-12-02
+Coventry City,7,opta,defending_xg_per_shot_against,0.097,9,2026-12-02
+Coventry City,7,opta,misc_errors_lead_to_goal,2.0,9,2026-12-02
+Coventry City,7,opta,misc_errors_lead_to_shot,10.0,9,2026-12-02
+Coventry City,7,opta,misc_fouls_lost,129.0,9,2026-12-02
+Coventry City,7,opta,misc_fouls_won,131.0,9,2026-12-02
+Coventry City,7,opta,misc_opp_reds,1.0,9,2026-12-02
+Coventry City,7,opta,misc_opp_yellows,16.0,9,2026-12-02
+Coventry City,7,opta,misc_pens_conceded,2.0,9,2026-12-02
+Coventry City,7,opta,misc_pens_won,1.0,9,2026-12-02
+Coventry City,7,opta,misc_reds,1.0,9,2026-12-02
+Coventry City,7,opta,misc_subs_goals,2.0,9,2026-12-02
+Coventry City,7,opta,misc_subs_used,53.0,9,2026-12-02
+Coventry City,7,opta,misc_yellows,13.0,9,2026-12-02
+Coventry City,7,opta,possession_accuracy,77.37,9,2026-12-02
+Coventry City,7,opta,possession_aerial_duel_success_perc,45.91,9,2026-12-02
+Coventry City,7,opta,possession_backward_pass_perc,18.28,9,2026-12-02
+Coventry City,7,opta,possession_blocks,72.0,9,2026-12-02
+Coventry City,7,opta,possession_clearances,361.0,9,2026-12-02
+Coventry City,7,opta,possession_final_third_passes,1292.0,9,2026-12-02
+Coventry City,7,opta,possession_fwd_pass_perc,39.37,9,2026-12-02
+Coventry City,7,opta,possession_ground_duel_success_perc,47.83,9,2026-12-02
+Coventry City,7,opta,possession_interceptions,115.0,9,2026-12-02
+Coventry City,7,opta,possession_left_pass_perc,21.53,9,2026-12-02
+Coventry City,7,opta,possession_op_cross_accuracy_perc,24.81,9,2026-12-02
+Coventry City,7,opta,possession_op_crosses,129.0,9,2026-12-02
+Coventry City,7,opta,possession_passes,4153.0,9,2026-12-02
+Coventry City,7,opta,possession_pos_perc,39.924999713897705,9,2026-12-02
+Coventry City,7,opta,possession_rec,522.0,9,2026-12-02
+Coventry City,7,opta,possession_right_pass_perc,20.83,9,2026-12-02
+Coventry City,7,opta,possession_successful_final_third_passes,813.0,9,2026-12-02
+Coventry City,7,opta,possession_successful_final_third_passes_perc,62.93,9,2026-12-02
+Coventry City,7,opta,possession_successful_long_balls_perc,38.9,9,2026-12-02
+Coventry City,7,opta,possession_successful_op_crosses,32.0,9,2026-12-02
+Coventry City,7,opta,possession_successful_pass,3213.0,9,2026-12-02
+Coventry City,7,opta,possession_through_balls,12.0,9,2026-12-02
+Coventry City,7,opta,possession_total_tackles,146.0,9,2026-12-02
+Coventry City,7,opta,sequences_build_up_goals,1.0,9,2026-12-02
+Coventry City,7,opta,sequences_build_ups,16.0,9,2026-12-02
+Coventry City,7,opta,sequences_defensive_actions,262.0,9,2026-12-02
+Coventry City,7,opta,sequences_direct_attack_goals,1.0,9,2026-12-02
+Coventry City,7,opta,sequences_direct_attacks,12.0,9,2026-12-02
+Coventry City,7,opta,sequences_direct_speed_for,1.99,9,2026-12-02
+Coventry City,7,opta,sequences_goal_ending_high_turnovers,1.0,9,2026-12-02
+Coventry City,7,opta,sequences_high_turnovers,64.0,9,2026-12-02
+Coventry City,7,opta,sequences_opposition_passes,4563.0,9,2026-12-02
+Coventry City,7,opta,sequences_passes_for,2.89,9,2026-12-02
+Coventry City,7,opta,sequences_ppda,17.4,9,2026-12-02
+Coventry City,7,opta,sequences_pressed_sequences,118.0,9,2026-12-02
+Coventry City,7,opta,sequences_seq_time_for,7.91,9,2026-12-02
+Coventry City,7,opta,sequences_shot_ending_high_turnovers,10.0,9,2026-12-02
+Coventry City,7,opta,sequences_shot_ending_hto_perc,15.625,9,2026-12-02
+Coventry City,7,opta,sequences_start_distance,40.6,9,2026-12-02
+Coventry City,7,opta,sequences_ten_plus_passes,83.0,9,2026-12-02
+Crystal Palace,8,opta,attack_goals,14.0,31,2026-12-02
+Crystal Palace,8,opta,attack_goals_in_box_perc,85.714,31,2026-12-02
+Crystal Palace,8,opta,attack_goals_vs_xg,-2.65,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_dfk,3.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_dfk_goals,0.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_fast_break_goals,1.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_fast_break_shots,10.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_headed_goals,2.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_headed_shots,25.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_hit_woodwork,7.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_offsides,26.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_pen_goals,1.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_pens,1.0,31,2026-12-02
+Crystal Palace,8,opta,attack_misc_tch_in_box,245.0,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_goals_in_box_perc,84.6154,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_goals_vs_xg,-2.86,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_np_goals,13.0,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_np_shots,131.0,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_np_sot,46.0,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_shot_conv,9.9237,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_shots_in_box_perc,67.1756,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_team_np_xG,15.86,31,2026-12-02
+Crystal Palace,8,opta,attack_non_pen_xg_per_shot,0.121,31,2026-12-02
+Crystal Palace,8,opta,attack_set_piece_sp_goals,3.0,31,2026-12-02
+Crystal Palace,8,opta,attack_set_piece_sp_shots,45.0,31,2026-12-02
+Crystal Palace,8,opta,attack_set_piece_team_sp_goal_perc,21.43,31,2026-12-02
+Crystal Palace,8,opta,attack_set_piece_team_sp_shot_perc,34.09,31,2026-12-02
+Crystal Palace,8,opta,attack_set_piece_team_sp_xG,4.65,31,2026-12-02
+Crystal Palace,8,opta,attack_set_piece_team_sp_xg_perc,27.93,31,2026-12-02
+Crystal Palace,8,opta,attack_shot_conv,10.6061,31,2026-12-02
+Crystal Palace,8,opta,attack_shots_in_box_perc,67.424,31,2026-12-02
+Crystal Palace,8,opta,attack_sot,47.0,31,2026-12-02
+Crystal Palace,8,opta,attack_total_shots,132.0,31,2026-12-02
+Crystal Palace,8,opta,attack_xg,16.65,31,2026-12-02
+Crystal Palace,8,opta,attack_xg_per_shot,0.126,31,2026-12-02
+Crystal Palace,8,opta,defending_goals_against,30.0,31,2026-12-02
+Crystal Palace,8,opta,defending_goals_in_box_perc_against,80.0,31,2026-12-02
+Crystal Palace,8,opta,defending_goals_vs_xg_conceded,4.78,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_dfk_against,2.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_dfk_goals_against,0.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_fast_break_goals_against,4.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_fast_break_shots_against,18.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_headed_goals_against,8.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_headed_shots_against,37.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_offsides_provoked,15.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_opp_hit_woodwork,2.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_opp_tch_in_box,416.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_pen_goals_against,0.0,31,2026-12-02
+Crystal Palace,8,opta,defending_misc_pens_faced,0.0,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_goals_in_box_perc_against,80.0,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_goals_vs_xg_against,4.78,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_np_goals_against,30.0,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_np_shots_against,211.0,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_np_sot_against,74.0,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_shot_conv_against,14.218,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_shots_in_box_perc_against,72.5118,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_team_np_xG_against,25.22,31,2026-12-02
+Crystal Palace,8,opta,defending_non_pen_xg_per_shot_against,0.12,31,2026-12-02
+Crystal Palace,8,opta,defending_set_piece_sp_goals_against,6.0,31,2026-12-02
+Crystal Palace,8,opta,defending_set_piece_sp_shots,73.0,31,2026-12-02
+Crystal Palace,8,opta,defending_set_piece_team_sp_goal_perc_against,20.0,31,2026-12-02
+Crystal Palace,8,opta,defending_set_piece_team_sp_shot_perc_against,34.6,31,2026-12-02
+Crystal Palace,8,opta,defending_set_piece_team_sp_xG_against,8.4,31,2026-12-02
+Crystal Palace,8,opta,defending_set_piece_team_sp_xg_perc_against,33.3,31,2026-12-02
+Crystal Palace,8,opta,defending_shot_conv_against,14.218,31,2026-12-02
+Crystal Palace,8,opta,defending_shots_in_box_perc_against,72.5118,31,2026-12-02
+Crystal Palace,8,opta,defending_sot_against,74.0,31,2026-12-02
+Crystal Palace,8,opta,defending_total_shots_against,211.0,31,2026-12-02
+Crystal Palace,8,opta,defending_xg_against,25.22,31,2026-12-02
+Crystal Palace,8,opta,defending_xg_per_shot_against,0.12,31,2026-12-02
+Crystal Palace,8,opta,misc_errors_lead_to_goal,4.0,31,2026-12-02
+Crystal Palace,8,opta,misc_errors_lead_to_shot,17.0,31,2026-12-02
+Crystal Palace,8,opta,misc_fouls_lost,120.0,31,2026-12-02
+Crystal Palace,8,opta,misc_fouls_won,126.0,31,2026-12-02
+Crystal Palace,8,opta,misc_opp_reds,0.0,31,2026-12-02
+Crystal Palace,8,opta,misc_opp_yellows,25.0,31,2026-12-02
+Crystal Palace,8,opta,misc_pens_conceded,0.0,31,2026-12-02
+Crystal Palace,8,opta,misc_pens_won,1.0,31,2026-12-02
+Crystal Palace,8,opta,misc_reds,2.0,31,2026-12-02
+Crystal Palace,8,opta,misc_subs_goals,2.0,31,2026-12-02
+Crystal Palace,8,opta,misc_subs_used,53.0,31,2026-12-02
+Crystal Palace,8,opta,misc_yellows,18.0,31,2026-12-02
+Crystal Palace,8,opta,possession_accuracy,79.26,31,2026-12-02
+Crystal Palace,8,opta,possession_aerial_duel_success_perc,45.63,31,2026-12-02
+Crystal Palace,8,opta,possession_backward_pass_perc,14.13,31,2026-12-02
+Crystal Palace,8,opta,possession_blocks,64.0,31,2026-12-02
+Crystal Palace,8,opta,possession_clearances,360.0,31,2026-12-02
+Crystal Palace,8,opta,possession_final_third_passes,1255.0,31,2026-12-02
+Crystal Palace,8,opta,possession_fwd_pass_perc,35.32,31,2026-12-02
+Crystal Palace,8,opta,possession_ground_duel_success_perc,53.43,31,2026-12-02
+Crystal Palace,8,opta,possession_interceptions,116.0,31,2026-12-02
+Crystal Palace,8,opta,possession_left_pass_perc,24.81,31,2026-12-02
+Crystal Palace,8,opta,possession_op_cross_accuracy_perc,18.66,31,2026-12-02
+Crystal Palace,8,opta,possession_op_crosses,134.0,31,2026-12-02
+Crystal Palace,8,opta,possession_passes,4889.0,31,2026-12-02
+Crystal Palace,8,opta,possession_pos_perc,46.291666666666664,31,2026-12-02
+Crystal Palace,8,opta,possession_rec,570.0,31,2026-12-02
+Crystal Palace,8,opta,possession_right_pass_perc,25.73,31,2026-12-02
+Crystal Palace,8,opta,possession_successful_final_third_passes,822.0,31,2026-12-02
+Crystal Palace,8,opta,possession_successful_final_third_passes_perc,65.5,31,2026-12-02
+Crystal Palace,8,opta,possession_successful_long_balls_perc,39.67,31,2026-12-02
+Crystal Palace,8,opta,possession_successful_op_crosses,25.0,31,2026-12-02
+Crystal Palace,8,opta,possession_successful_pass,3875.0,31,2026-12-02
+Crystal Palace,8,opta,possession_through_balls,28.0,31,2026-12-02
+Crystal Palace,8,opta,possession_total_tackles,252.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_build_up_goals,0.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_build_ups,11.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_defensive_actions,300.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_direct_attack_goals,0.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_direct_attacks,14.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_direct_speed_for,1.94,31,2026-12-02
+Crystal Palace,8,opta,sequences_goal_ending_high_turnovers,0.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_high_turnovers,79.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_opposition_passes,4001.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_passes_for,3.22,31,2026-12-02
+Crystal Palace,8,opta,sequences_ppda,13.3,31,2026-12-02
+Crystal Palace,8,opta,sequences_pressed_sequences,120.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_seq_time_for,8.29,31,2026-12-02
+Crystal Palace,8,opta,sequences_shot_ending_high_turnovers,8.0,31,2026-12-02
+Crystal Palace,8,opta,sequences_shot_ending_hto_perc,10.127,31,2026-12-02
+Crystal Palace,8,opta,sequences_start_distance,40.2,31,2026-12-02
+Crystal Palace,8,opta,sequences_ten_plus_passes,89.0,31,2026-12-02
+Everton,9,opta,attack_goals,13.0,11,2026-12-02
+Everton,9,opta,attack_goals_in_box_perc,84.615,11,2026-12-02
+Everton,9,opta,attack_goals_vs_xg,-1.74,11,2026-12-02
+Everton,9,opta,attack_misc_dfk,4.0,11,2026-12-02
+Everton,9,opta,attack_misc_dfk_goals,0.0,11,2026-12-02
+Everton,9,opta,attack_misc_fast_break_goals,0.0,11,2026-12-02
+Everton,9,opta,attack_misc_fast_break_shots,8.0,11,2026-12-02
+Everton,9,opta,attack_misc_headed_goals,3.0,11,2026-12-02
+Everton,9,opta,attack_misc_headed_shots,33.0,11,2026-12-02
+Everton,9,opta,attack_misc_hit_woodwork,0.0,11,2026-12-02
+Everton,9,opta,attack_misc_offsides,22.0,11,2026-12-02
+Everton,9,opta,attack_misc_pen_goals,0.0,11,2026-12-02
+Everton,9,opta,attack_misc_pens,0.0,11,2026-12-02
+Everton,9,opta,attack_misc_tch_in_box,286.0,11,2026-12-02
+Everton,9,opta,attack_non_pen_goals_in_box_perc,84.6154,11,2026-12-02
+Everton,9,opta,attack_non_pen_goals_vs_xg,-1.74,11,2026-12-02
+Everton,9,opta,attack_non_pen_np_goals,13.0,11,2026-12-02
+Everton,9,opta,attack_non_pen_np_shots,158.0,11,2026-12-02
+Everton,9,opta,attack_non_pen_np_sot,56.0,11,2026-12-02
+Everton,9,opta,attack_non_pen_shot_conv,8.2278,11,2026-12-02
+Everton,9,opta,attack_non_pen_shots_in_box_perc,70.2532,11,2026-12-02
+Everton,9,opta,attack_non_pen_team_np_xG,14.74,11,2026-12-02
+Everton,9,opta,attack_non_pen_xg_per_shot,0.093,11,2026-12-02
+Everton,9,opta,attack_set_piece_sp_goals,4.0,11,2026-12-02
+Everton,9,opta,attack_set_piece_sp_shots,50.0,11,2026-12-02
+Everton,9,opta,attack_set_piece_team_sp_goal_perc,30.77,11,2026-12-02
+Everton,9,opta,attack_set_piece_team_sp_shot_perc,31.65,11,2026-12-02
+Everton,9,opta,attack_set_piece_team_sp_xG,4.59,11,2026-12-02
+Everton,9,opta,attack_set_piece_team_sp_xg_perc,31.15,11,2026-12-02
+Everton,9,opta,attack_shot_conv,8.2278,11,2026-12-02
+Everton,9,opta,attack_shots_in_box_perc,70.253,11,2026-12-02
+Everton,9,opta,attack_sot,56.0,11,2026-12-02
+Everton,9,opta,attack_total_shots,158.0,11,2026-12-02
+Everton,9,opta,attack_xg,14.74,11,2026-12-02
+Everton,9,opta,attack_xg_per_shot,0.093,11,2026-12-02
+Everton,9,opta,defending_goals_against,15.0,11,2026-12-02
+Everton,9,opta,defending_goals_in_box_perc_against,86.6667,11,2026-12-02
+Everton,9,opta,defending_goals_vs_xg_conceded,-3.35,11,2026-12-02
+Everton,9,opta,defending_misc_dfk_against,4.0,11,2026-12-02
+Everton,9,opta,defending_misc_dfk_goals_against,0.0,11,2026-12-02
+Everton,9,opta,defending_misc_fast_break_goals_against,2.0,11,2026-12-02
+Everton,9,opta,defending_misc_fast_break_shots_against,16.0,11,2026-12-02
+Everton,9,opta,defending_misc_headed_goals_against,2.0,11,2026-12-02
+Everton,9,opta,defending_misc_headed_shots_against,32.0,11,2026-12-02
+Everton,9,opta,defending_misc_offsides_provoked,9.0,11,2026-12-02
+Everton,9,opta,defending_misc_opp_hit_woodwork,4.0,11,2026-12-02
+Everton,9,opta,defending_misc_opp_tch_in_box,360.0,11,2026-12-02
+Everton,9,opta,defending_misc_pen_goals_against,0.0,11,2026-12-02
+Everton,9,opta,defending_misc_pens_faced,0.0,11,2026-12-02
+Everton,9,opta,defending_non_pen_goals_in_box_perc_against,86.6667,11,2026-12-02
+Everton,9,opta,defending_non_pen_goals_vs_xg_against,-3.35,11,2026-12-02
+Everton,9,opta,defending_non_pen_np_goals_against,15.0,11,2026-12-02
+Everton,9,opta,defending_non_pen_np_shots_against,190.0,11,2026-12-02
+Everton,9,opta,defending_non_pen_np_sot_against,50.0,11,2026-12-02
+Everton,9,opta,defending_non_pen_shot_conv_against,7.8947,11,2026-12-02
+Everton,9,opta,defending_non_pen_shots_in_box_perc_against,62.1053,11,2026-12-02
+Everton,9,opta,defending_non_pen_team_np_xG_against,18.35,11,2026-12-02
+Everton,9,opta,defending_non_pen_xg_per_shot_against,0.097,11,2026-12-02
+Everton,9,opta,defending_set_piece_sp_goals_against,4.0,11,2026-12-02
+Everton,9,opta,defending_set_piece_sp_shots,44.0,11,2026-12-02
+Everton,9,opta,defending_set_piece_team_sp_goal_perc_against,26.67,11,2026-12-02
+Everton,9,opta,defending_set_piece_team_sp_shot_perc_against,23.16,11,2026-12-02
+Everton,9,opta,defending_set_piece_team_sp_xG_against,4.76,11,2026-12-02
+Everton,9,opta,defending_set_piece_team_sp_xg_perc_against,25.93,11,2026-12-02
+Everton,9,opta,defending_shot_conv_against,7.8947,11,2026-12-02
+Everton,9,opta,defending_shots_in_box_perc_against,62.1053,11,2026-12-02
+Everton,9,opta,defending_sot_against,50.0,11,2026-12-02
+Everton,9,opta,defending_total_shots_against,190.0,11,2026-12-02
+Everton,9,opta,defending_xg_against,18.35,11,2026-12-02
+Everton,9,opta,defending_xg_per_shot_against,0.097,11,2026-12-02
+Everton,9,opta,misc_errors_lead_to_goal,2.0,11,2026-12-02
+Everton,9,opta,misc_errors_lead_to_shot,8.0,11,2026-12-02
+Everton,9,opta,misc_fouls_lost,105.0,11,2026-12-02
+Everton,9,opta,misc_fouls_won,133.0,11,2026-12-02
+Everton,9,opta,misc_opp_reds,2.0,11,2026-12-02
+Everton,9,opta,misc_opp_yellows,19.0,11,2026-12-02
+Everton,9,opta,misc_pens_conceded,0.0,11,2026-12-02
+Everton,9,opta,misc_pens_won,0.0,11,2026-12-02
+Everton,9,opta,misc_reds,1.0,11,2026-12-02
+Everton,9,opta,misc_subs_goals,1.0,11,2026-12-02
+Everton,9,opta,misc_subs_used,48.0,11,2026-12-02
+Everton,9,opta,misc_yellows,21.0,11,2026-12-02
+Everton,9,opta,possession_accuracy,82.09,11,2026-12-02
+Everton,9,opta,possession_aerial_duel_success_perc,53.92,11,2026-12-02
+Everton,9,opta,possession_backward_pass_perc,17.01,11,2026-12-02
+Everton,9,opta,possession_blocks,75.0,11,2026-12-02
+Everton,9,opta,possession_clearances,341.0,11,2026-12-02
+Everton,9,opta,possession_final_third_passes,1462.0,11,2026-12-02
+Everton,9,opta,possession_fwd_pass_perc,33.95,11,2026-12-02
+Everton,9,opta,possession_ground_duel_success_perc,53.93,11,2026-12-02
+Everton,9,opta,possession_interceptions,108.0,11,2026-12-02
+Everton,9,opta,possession_left_pass_perc,25.59,11,2026-12-02
+Everton,9,opta,possession_op_cross_accuracy_perc,19.23,11,2026-12-02
+Everton,9,opta,possession_op_crosses,156.0,11,2026-12-02
+Everton,9,opta,possession_passes,4880.0,11,2026-12-02
+Everton,9,opta,possession_pos_perc,44.48333263397217,11,2026-12-02
+Everton,9,opta,possession_rec,593.0,11,2026-12-02
+Everton,9,opta,possession_right_pass_perc,23.44,11,2026-12-02
+Everton,9,opta,possession_successful_final_third_passes,1055.0,11,2026-12-02
+Everton,9,opta,possession_successful_final_third_passes_perc,72.16,11,2026-12-02
+Everton,9,opta,possession_successful_long_balls_perc,39.27,11,2026-12-02
+Everton,9,opta,possession_successful_op_crosses,30.0,11,2026-12-02
+Everton,9,opta,possession_successful_pass,4006.0,11,2026-12-02
+Everton,9,opta,possession_through_balls,16.0,11,2026-12-02
+Everton,9,opta,possession_total_tackles,199.0,11,2026-12-02
+Everton,9,opta,sequences_build_up_goals,1.0,11,2026-12-02
+Everton,9,opta,sequences_build_ups,25.0,11,2026-12-02
+Everton,9,opta,sequences_defensive_actions,269.0,11,2026-12-02
+Everton,9,opta,sequences_direct_attack_goals,0.0,11,2026-12-02
+Everton,9,opta,sequences_direct_attacks,18.0,11,2026-12-02
+Everton,9,opta,sequences_direct_speed_for,1.79,11,2026-12-02
+Everton,9,opta,sequences_goal_ending_high_turnovers,1.0,11,2026-12-02
+Everton,9,opta,sequences_high_turnovers,71.0,11,2026-12-02
+Everton,9,opta,sequences_opposition_passes,4091.0,11,2026-12-02
+Everton,9,opta,sequences_passes_for,3.43,11,2026-12-02
+Everton,9,opta,sequences_ppda,15.2,11,2026-12-02
+Everton,9,opta,sequences_pressed_sequences,128.0,11,2026-12-02
+Everton,9,opta,sequences_seq_time_for,9.52,11,2026-12-02
+Everton,9,opta,sequences_shot_ending_high_turnovers,18.0,11,2026-12-02
+Everton,9,opta,sequences_shot_ending_hto_perc,25.352,11,2026-12-02
+Everton,9,opta,sequences_start_distance,39.1,11,2026-12-02
+Everton,9,opta,sequences_ten_plus_passes,119.0,11,2026-12-02
+Fulham,10,opta,attack_goals,12.0,54,2026-12-02
+Fulham,10,opta,attack_goals_in_box_perc,75.0,54,2026-12-02
+Fulham,10,opta,attack_goals_vs_xg,-4.5,54,2026-12-02
+Fulham,10,opta,attack_misc_dfk,2.0,54,2026-12-02
+Fulham,10,opta,attack_misc_dfk_goals,0.0,54,2026-12-02
+Fulham,10,opta,attack_misc_fast_break_goals,1.0,54,2026-12-02
+Fulham,10,opta,attack_misc_fast_break_shots,13.0,54,2026-12-02
+Fulham,10,opta,attack_misc_headed_goals,1.0,54,2026-12-02
+Fulham,10,opta,attack_misc_headed_shots,24.0,54,2026-12-02
+Fulham,10,opta,attack_misc_hit_woodwork,3.0,54,2026-12-02
+Fulham,10,opta,attack_misc_offsides,22.0,54,2026-12-02
+Fulham,10,opta,attack_misc_pen_goals,1.0,54,2026-12-02
+Fulham,10,opta,attack_misc_pens,1.0,54,2026-12-02
+Fulham,10,opta,attack_misc_tch_in_box,372.0,54,2026-12-02
+Fulham,10,opta,attack_non_pen_goals_in_box_perc,72.7273,54,2026-12-02
+Fulham,10,opta,attack_non_pen_goals_vs_xg,-4.72,54,2026-12-02
+Fulham,10,opta,attack_non_pen_np_goals,11.0,54,2026-12-02
+Fulham,10,opta,attack_non_pen_np_shots,152.0,54,2026-12-02
+Fulham,10,opta,attack_non_pen_np_sot,52.0,54,2026-12-02
+Fulham,10,opta,attack_non_pen_shot_conv,7.2368,54,2026-12-02
+Fulham,10,opta,attack_non_pen_shots_in_box_perc,76.9737,54,2026-12-02
+Fulham,10,opta,attack_non_pen_team_np_xG,15.72,54,2026-12-02
+Fulham,10,opta,attack_non_pen_xg_per_shot,0.103,54,2026-12-02
+Fulham,10,opta,attack_set_piece_sp_goals,2.0,54,2026-12-02
+Fulham,10,opta,attack_set_piece_sp_shots,40.0,54,2026-12-02
+Fulham,10,opta,attack_set_piece_team_sp_goal_perc,16.67,54,2026-12-02
+Fulham,10,opta,attack_set_piece_team_sp_shot_perc,26.14,54,2026-12-02
+Fulham,10,opta,attack_set_piece_team_sp_xG,3.33,54,2026-12-02
+Fulham,10,opta,attack_set_piece_team_sp_xg_perc,20.15,54,2026-12-02
+Fulham,10,opta,attack_shot_conv,7.8431,54,2026-12-02
+Fulham,10,opta,attack_shots_in_box_perc,77.124,54,2026-12-02
+Fulham,10,opta,attack_sot,53.0,54,2026-12-02
+Fulham,10,opta,attack_total_shots,153.0,54,2026-12-02
+Fulham,10,opta,attack_xg,16.5,54,2026-12-02
+Fulham,10,opta,attack_xg_per_shot,0.108,54,2026-12-02
+Fulham,10,opta,defending_goals_against,15.0,54,2026-12-02
+Fulham,10,opta,defending_goals_in_box_perc_against,73.3333,54,2026-12-02
+Fulham,10,opta,defending_goals_vs_xg_conceded,-2.51,54,2026-12-02
+Fulham,10,opta,defending_misc_dfk_against,5.0,54,2026-12-02
+Fulham,10,opta,defending_misc_dfk_goals_against,0.0,54,2026-12-02
+Fulham,10,opta,defending_misc_fast_break_goals_against,2.0,54,2026-12-02
+Fulham,10,opta,defending_misc_fast_break_shots_against,9.0,54,2026-12-02
+Fulham,10,opta,defending_misc_headed_goals_against,1.0,54,2026-12-02
+Fulham,10,opta,defending_misc_headed_shots_against,30.0,54,2026-12-02
+Fulham,10,opta,defending_misc_offsides_provoked,25.0,54,2026-12-02
+Fulham,10,opta,defending_misc_opp_hit_woodwork,4.0,54,2026-12-02
+Fulham,10,opta,defending_misc_opp_tch_in_box,293.0,54,2026-12-02
+Fulham,10,opta,defending_misc_pen_goals_against,0.0,54,2026-12-02
+Fulham,10,opta,defending_misc_pens_faced,1.0,54,2026-12-02
+Fulham,10,opta,defending_non_pen_goals_in_box_perc_against,66.6667,54,2026-12-02
+Fulham,10,opta,defending_non_pen_goals_vs_xg_against,-1.72,54,2026-12-02
+Fulham,10,opta,defending_non_pen_np_goals_against,15.0,54,2026-12-02
+Fulham,10,opta,defending_non_pen_np_shots_against,162.0,54,2026-12-02
+Fulham,10,opta,defending_non_pen_np_sot_against,48.0,54,2026-12-02
+Fulham,10,opta,defending_non_pen_shot_conv_against,9.2593,54,2026-12-02
+Fulham,10,opta,defending_non_pen_shots_in_box_perc_against,66.0494,54,2026-12-02
+Fulham,10,opta,defending_non_pen_team_np_xG_against,16.72,54,2026-12-02
+Fulham,10,opta,defending_non_pen_xg_per_shot_against,0.103,54,2026-12-02
+Fulham,10,opta,defending_set_piece_sp_goals_against,2.0,54,2026-12-02
+Fulham,10,opta,defending_set_piece_sp_shots,52.0,54,2026-12-02
+Fulham,10,opta,defending_set_piece_team_sp_goal_perc_against,13.33,54,2026-12-02
+Fulham,10,opta,defending_set_piece_team_sp_shot_perc_against,31.9,54,2026-12-02
+Fulham,10,opta,defending_set_piece_team_sp_xG_against,3.32,54,2026-12-02
+Fulham,10,opta,defending_set_piece_team_sp_xg_perc_against,18.94,54,2026-12-02
+Fulham,10,opta,defending_shot_conv_against,9.2025,54,2026-12-02
+Fulham,10,opta,defending_shots_in_box_perc_against,66.2577,54,2026-12-02
+Fulham,10,opta,defending_sot_against,48.0,54,2026-12-02
+Fulham,10,opta,defending_total_shots_against,163.0,54,2026-12-02
+Fulham,10,opta,defending_xg_against,17.51,54,2026-12-02
+Fulham,10,opta,defending_xg_per_shot_against,0.107,54,2026-12-02
+Fulham,10,opta,misc_errors_lead_to_goal,3.0,54,2026-12-02
+Fulham,10,opta,misc_errors_lead_to_shot,13.0,54,2026-12-02
+Fulham,10,opta,misc_fouls_lost,127.0,54,2026-12-02
+Fulham,10,opta,misc_fouls_won,106.0,54,2026-12-02
+Fulham,10,opta,misc_opp_reds,1.0,54,2026-12-02
+Fulham,10,opta,misc_opp_yellows,14.0,54,2026-12-02
+Fulham,10,opta,misc_pens_conceded,1.0,54,2026-12-02
+Fulham,10,opta,misc_pens_won,1.0,54,2026-12-02
+Fulham,10,opta,misc_reds,1.0,54,2026-12-02
+Fulham,10,opta,misc_subs_goals,1.0,54,2026-12-02
+Fulham,10,opta,misc_subs_used,55.0,54,2026-12-02
+Fulham,10,opta,misc_yellows,24.0,54,2026-12-02
+Fulham,10,opta,possession_accuracy,85.86,54,2026-12-02
+Fulham,10,opta,possession_aerial_duel_success_perc,50.32,54,2026-12-02
+Fulham,10,opta,possession_backward_pass_perc,16.34,54,2026-12-02
+Fulham,10,opta,possession_blocks,53.0,54,2026-12-02
+Fulham,10,opta,possession_clearances,315.0,54,2026-12-02
+Fulham,10,opta,possession_final_third_passes,1635.0,54,2026-12-02
+Fulham,10,opta,possession_fwd_pass_perc,29.27,54,2026-12-02
+Fulham,10,opta,possession_ground_duel_success_perc,48.79,54,2026-12-02
+Fulham,10,opta,possession_interceptions,89.0,54,2026-12-02
+Fulham,10,opta,possession_left_pass_perc,26.98,54,2026-12-02
+Fulham,10,opta,possession_op_cross_accuracy_perc,20.74,54,2026-12-02
+Fulham,10,opta,possession_op_crosses,135.0,54,2026-12-02
+Fulham,10,opta,possession_passes,6642.0,54,2026-12-02
+Fulham,10,opta,possession_pos_perc,55.916666984558105,54,2026-12-02
+Fulham,10,opta,possession_rec,551.0,54,2026-12-02
+Fulham,10,opta,possession_right_pass_perc,27.42,54,2026-12-02
+Fulham,10,opta,possession_successful_final_third_passes,1222.0,54,2026-12-02
+Fulham,10,opta,possession_successful_final_third_passes_perc,74.74,54,2026-12-02
+Fulham,10,opta,possession_successful_long_balls_perc,43.55,54,2026-12-02
+Fulham,10,opta,possession_successful_op_crosses,28.0,54,2026-12-02
+Fulham,10,opta,possession_successful_pass,5703.0,54,2026-12-02
+Fulham,10,opta,possession_through_balls,33.0,54,2026-12-02
+Fulham,10,opta,possession_total_tackles,187.0,54,2026-12-02
+Fulham,10,opta,sequences_build_up_goals,1.0,54,2026-12-02
+Fulham,10,opta,sequences_build_ups,51.0,54,2026-12-02
+Fulham,10,opta,sequences_defensive_actions,296.0,54,2026-12-02
+Fulham,10,opta,sequences_direct_attack_goals,0.0,54,2026-12-02
+Fulham,10,opta,sequences_direct_attacks,22.0,54,2026-12-02
+Fulham,10,opta,sequences_direct_speed_for,1.45,54,2026-12-02
+Fulham,10,opta,sequences_goal_ending_high_turnovers,0.0,54,2026-12-02
+Fulham,10,opta,sequences_high_turnovers,67.0,54,2026-12-02
+Fulham,10,opta,sequences_opposition_passes,3743.0,54,2026-12-02
+Fulham,10,opta,sequences_passes_for,4.39,54,2026-12-02
+Fulham,10,opta,sequences_ppda,12.6,54,2026-12-02
+Fulham,10,opta,sequences_pressed_sequences,129.0,54,2026-12-02
+Fulham,10,opta,sequences_seq_time_for,12.09,54,2026-12-02
+Fulham,10,opta,sequences_shot_ending_high_turnovers,14.0,54,2026-12-02
+Fulham,10,opta,sequences_shot_ending_hto_perc,20.896,54,2026-12-02
+Fulham,10,opta,sequences_start_distance,41.5,54,2026-12-02
+Fulham,10,opta,sequences_ten_plus_passes,180.0,54,2026-12-02
+Hull City,11,opta,attack_goals,16.0,88,2026-12-02
+Hull City,11,opta,attack_goals_in_box_perc,75.0,88,2026-12-02
+Hull City,11,opta,attack_goals_vs_xg,3.41,88,2026-12-02
+Hull City,11,opta,attack_misc_dfk,4.0,88,2026-12-02
+Hull City,11,opta,attack_misc_dfk_goals,1.0,88,2026-12-02
+Hull City,11,opta,attack_misc_fast_break_goals,4.0,88,2026-12-02
+Hull City,11,opta,attack_misc_fast_break_shots,16.0,88,2026-12-02
+Hull City,11,opta,attack_misc_headed_goals,2.0,88,2026-12-02
+Hull City,11,opta,attack_misc_headed_shots,20.0,88,2026-12-02
+Hull City,11,opta,attack_misc_hit_woodwork,4.0,88,2026-12-02
+Hull City,11,opta,attack_misc_offsides,17.0,88,2026-12-02
+Hull City,11,opta,attack_misc_pen_goals,1.0,88,2026-12-02
+Hull City,11,opta,attack_misc_pens,1.0,88,2026-12-02
+Hull City,11,opta,attack_misc_tch_in_box,229.0,88,2026-12-02
+Hull City,11,opta,attack_non_pen_goals_in_box_perc,73.3333,88,2026-12-02
+Hull City,11,opta,attack_non_pen_goals_vs_xg,3.2,88,2026-12-02
+Hull City,11,opta,attack_non_pen_np_goals,15.0,88,2026-12-02
+Hull City,11,opta,attack_non_pen_np_shots,124.0,88,2026-12-02
+Hull City,11,opta,attack_non_pen_np_sot,40.0,88,2026-12-02
+Hull City,11,opta,attack_non_pen_shot_conv,12.0968,88,2026-12-02
+Hull City,11,opta,attack_non_pen_shots_in_box_perc,62.0968,88,2026-12-02
+Hull City,11,opta,attack_non_pen_team_np_xG,11.8,88,2026-12-02
+Hull City,11,opta,attack_non_pen_xg_per_shot,0.095,88,2026-12-02
+Hull City,11,opta,attack_set_piece_sp_goals,5.0,88,2026-12-02
+Hull City,11,opta,attack_set_piece_sp_shots,42.0,88,2026-12-02
+Hull City,11,opta,attack_set_piece_team_sp_goal_perc,31.25,88,2026-12-02
+Hull City,11,opta,attack_set_piece_team_sp_shot_perc,33.6,88,2026-12-02
+Hull City,11,opta,attack_set_piece_team_sp_xG,3.09,88,2026-12-02
+Hull City,11,opta,attack_set_piece_team_sp_xg_perc,24.55,88,2026-12-02
+Hull City,11,opta,attack_shot_conv,12.8,88,2026-12-02
+Hull City,11,opta,attack_shots_in_box_perc,62.4,88,2026-12-02
+Hull City,11,opta,attack_sot,41.0,88,2026-12-02
+Hull City,11,opta,attack_total_shots,125.0,88,2026-12-02
+Hull City,11,opta,attack_xg,12.59,88,2026-12-02
+Hull City,11,opta,attack_xg_per_shot,0.101,88,2026-12-02
+Hull City,11,opta,defending_goals_against,13.0,88,2026-12-02
+Hull City,11,opta,defending_goals_in_box_perc_against,84.6154,88,2026-12-02
+Hull City,11,opta,defending_goals_vs_xg_conceded,-4.86,88,2026-12-02
+Hull City,11,opta,defending_misc_dfk_against,7.0,88,2026-12-02
+Hull City,11,opta,defending_misc_dfk_goals_against,0.0,88,2026-12-02
+Hull City,11,opta,defending_misc_fast_break_goals_against,2.0,88,2026-12-02
+Hull City,11,opta,defending_misc_fast_break_shots_against,8.0,88,2026-12-02
+Hull City,11,opta,defending_misc_headed_goals_against,1.0,88,2026-12-02
+Hull City,11,opta,defending_misc_headed_shots_against,36.0,88,2026-12-02
+Hull City,11,opta,defending_misc_offsides_provoked,29.0,88,2026-12-02
+Hull City,11,opta,defending_misc_opp_hit_woodwork,3.0,88,2026-12-02
+Hull City,11,opta,defending_misc_opp_tch_in_box,392.0,88,2026-12-02
+Hull City,11,opta,defending_misc_pen_goals_against,0.0,88,2026-12-02
+Hull City,11,opta,defending_misc_pens_faced,1.0,88,2026-12-02
+Hull City,11,opta,defending_non_pen_goals_in_box_perc_against,76.9231,88,2026-12-02
+Hull City,11,opta,defending_non_pen_goals_vs_xg_against,-4.08,88,2026-12-02
+Hull City,11,opta,defending_non_pen_np_goals_against,13.0,88,2026-12-02
+Hull City,11,opta,defending_non_pen_np_shots_against,175.0,88,2026-12-02
+Hull City,11,opta,defending_non_pen_np_sot_against,64.0,88,2026-12-02
+Hull City,11,opta,defending_non_pen_shot_conv_against,7.4286,88,2026-12-02
+Hull City,11,opta,defending_non_pen_shots_in_box_perc_against,70.2857,88,2026-12-02
+Hull City,11,opta,defending_non_pen_team_np_xG_against,17.08,88,2026-12-02
+Hull City,11,opta,defending_non_pen_xg_per_shot_against,0.098,88,2026-12-02
+Hull City,11,opta,defending_set_piece_sp_goals_against,2.0,88,2026-12-02
+Hull City,11,opta,defending_set_piece_sp_shots,44.0,88,2026-12-02
+Hull City,11,opta,defending_set_piece_team_sp_goal_perc_against,15.38,88,2026-12-02
+Hull City,11,opta,defending_set_piece_team_sp_shot_perc_against,25.0,88,2026-12-02
+Hull City,11,opta,defending_set_piece_team_sp_xG_against,2.95,88,2026-12-02
+Hull City,11,opta,defending_set_piece_team_sp_xg_perc_against,16.5,88,2026-12-02
+Hull City,11,opta,defending_shot_conv_against,7.3864,88,2026-12-02
+Hull City,11,opta,defending_shots_in_box_perc_against,70.4545,88,2026-12-02
+Hull City,11,opta,defending_sot_against,65.0,88,2026-12-02
+Hull City,11,opta,defending_total_shots_against,176.0,88,2026-12-02
+Hull City,11,opta,defending_xg_against,17.86,88,2026-12-02
+Hull City,11,opta,defending_xg_per_shot_against,0.102,88,2026-12-02
+Hull City,11,opta,misc_errors_lead_to_goal,6.0,88,2026-12-02
+Hull City,11,opta,misc_errors_lead_to_shot,12.0,88,2026-12-02
+Hull City,11,opta,misc_fouls_lost,131.0,88,2026-12-02
+Hull City,11,opta,misc_fouls_won,103.0,88,2026-12-02
+Hull City,11,opta,misc_opp_reds,2.0,88,2026-12-02
+Hull City,11,opta,misc_opp_yellows,13.0,88,2026-12-02
+Hull City,11,opta,misc_pens_conceded,1.0,88,2026-12-02
+Hull City,11,opta,misc_pens_won,1.0,88,2026-12-02
+Hull City,11,opta,misc_reds,0.0,88,2026-12-02
+Hull City,11,opta,misc_subs_goals,3.0,88,2026-12-02
+Hull City,11,opta,misc_subs_used,61.0,88,2026-12-02
+Hull City,11,opta,misc_yellows,36.0,88,2026-12-02
+Hull City,11,opta,possession_accuracy,69.69,88,2026-12-02
+Hull City,11,opta,possession_aerial_duel_success_perc,48.07,88,2026-12-02
+Hull City,11,opta,possession_backward_pass_perc,16.45,88,2026-12-02
+Hull City,11,opta,possession_blocks,51.0,88,2026-12-02
+Hull City,11,opta,possession_clearances,338.0,88,2026-12-02
+Hull City,11,opta,possession_final_third_passes,1075.0,88,2026-12-02
+Hull City,11,opta,possession_fwd_pass_perc,42.17,88,2026-12-02
+Hull City,11,opta,possession_ground_duel_success_perc,51.06,88,2026-12-02
+Hull City,11,opta,possession_interceptions,102.0,88,2026-12-02
+Hull City,11,opta,possession_left_pass_perc,21.28,88,2026-12-02
+Hull City,11,opta,possession_op_cross_accuracy_perc,16.88,88,2026-12-02
+Hull City,11,opta,possession_op_crosses,154.0,88,2026-12-02
+Hull City,11,opta,possession_passes,3398.0,88,2026-12-02
+Hull City,11,opta,possession_pos_perc,33.01666673024496,88,2026-12-02
+Hull City,11,opta,possession_rec,587.0,88,2026-12-02
+Hull City,11,opta,possession_right_pass_perc,20.1,88,2026-12-02
+Hull City,11,opta,possession_successful_final_third_passes,597.0,88,2026-12-02
+Hull City,11,opta,possession_successful_final_third_passes_perc,55.53,88,2026-12-02
+Hull City,11,opta,possession_successful_long_balls_perc,35.68,88,2026-12-02
+Hull City,11,opta,possession_successful_op_crosses,26.0,88,2026-12-02
+Hull City,11,opta,possession_successful_pass,2368.0,88,2026-12-02
+Hull City,11,opta,possession_through_balls,8.0,88,2026-12-02
+Hull City,11,opta,possession_total_tackles,209.0,88,2026-12-02
+Hull City,11,opta,sequences_build_up_goals,1.0,88,2026-12-02
+Hull City,11,opta,sequences_build_ups,5.0,88,2026-12-02
+Hull City,11,opta,sequences_defensive_actions,301.0,88,2026-12-02
+Hull City,11,opta,sequences_direct_attack_goals,2.0,88,2026-12-02
+Hull City,11,opta,sequences_direct_attacks,21.0,88,2026-12-02
+Hull City,11,opta,sequences_direct_speed_for,2.13,88,2026-12-02
+Hull City,11,opta,sequences_goal_ending_high_turnovers,3.0,88,2026-12-02
+Hull City,11,opta,sequences_high_turnovers,57.0,88,2026-12-02
+Hull City,11,opta,sequences_opposition_passes,4922.0,88,2026-12-02
+Hull City,11,opta,sequences_passes_for,2.43,88,2026-12-02
+Hull City,11,opta,sequences_ppda,16.4,88,2026-12-02
+Hull City,11,opta,sequences_pressed_sequences,123.0,88,2026-12-02
+Hull City,11,opta,sequences_seq_time_for,6.59,88,2026-12-02
+Hull City,11,opta,sequences_shot_ending_high_turnovers,13.0,88,2026-12-02
+Hull City,11,opta,sequences_shot_ending_hto_perc,22.807,88,2026-12-02
+Hull City,11,opta,sequences_start_distance,36.8,88,2026-12-02
+Hull City,11,opta,sequences_ten_plus_passes,39.0,88,2026-12-02
+Ipswich Town,12,opta,attack_goals,17.0,40,2026-12-02
+Ipswich Town,12,opta,attack_goals_in_box_perc,82.353,40,2026-12-02
+Ipswich Town,12,opta,attack_goals_vs_xg,2.32,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_dfk,7.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_dfk_goals,0.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_fast_break_goals,1.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_fast_break_shots,11.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_headed_goals,4.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_headed_shots,23.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_hit_woodwork,3.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_offsides,23.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_pen_goals,2.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_pens,2.0,40,2026-12-02
+Ipswich Town,12,opta,attack_misc_tch_in_box,233.0,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_goals_in_box_perc,80.0,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_goals_vs_xg,1.89,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_np_goals,15.0,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_np_shots,132.0,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_np_sot,45.0,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_shot_conv,11.3636,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_shots_in_box_perc,58.3333,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_team_np_xG,13.11,40,2026-12-02
+Ipswich Town,12,opta,attack_non_pen_xg_per_shot,0.099,40,2026-12-02
+Ipswich Town,12,opta,attack_set_piece_sp_goals,2.0,40,2026-12-02
+Ipswich Town,12,opta,attack_set_piece_sp_shots,24.0,40,2026-12-02
+Ipswich Town,12,opta,attack_set_piece_team_sp_goal_perc,11.76,40,2026-12-02
+Ipswich Town,12,opta,attack_set_piece_team_sp_shot_perc,17.91,40,2026-12-02
+Ipswich Town,12,opta,attack_set_piece_team_sp_xG,1.85,40,2026-12-02
+Ipswich Town,12,opta,attack_set_piece_team_sp_xg_perc,12.57,40,2026-12-02
+Ipswich Town,12,opta,attack_shot_conv,12.6866,40,2026-12-02
+Ipswich Town,12,opta,attack_shots_in_box_perc,58.955,40,2026-12-02
+Ipswich Town,12,opta,attack_sot,47.0,40,2026-12-02
+Ipswich Town,12,opta,attack_total_shots,134.0,40,2026-12-02
+Ipswich Town,12,opta,attack_xg,14.68,40,2026-12-02
+Ipswich Town,12,opta,attack_xg_per_shot,0.11,40,2026-12-02
+Ipswich Town,12,opta,defending_goals_against,24.0,40,2026-12-02
+Ipswich Town,12,opta,defending_goals_in_box_perc_against,75.0,40,2026-12-02
+Ipswich Town,12,opta,defending_goals_vs_xg_conceded,-0.03,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_dfk_against,7.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_dfk_goals_against,2.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_fast_break_goals_against,4.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_fast_break_shots_against,19.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_headed_goals_against,1.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_headed_shots_against,37.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_offsides_provoked,20.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_opp_hit_woodwork,3.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_opp_tch_in_box,317.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_pen_goals_against,1.0,40,2026-12-02
+Ipswich Town,12,opta,defending_misc_pens_faced,1.0,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_goals_in_box_perc_against,73.913,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_goals_vs_xg_against,-0.24,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_np_goals_against,23.0,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_np_shots_against,196.0,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_np_sot_against,66.0,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_shot_conv_against,11.7347,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_shots_in_box_perc_against,66.3265,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_team_np_xG_against,23.24,40,2026-12-02
+Ipswich Town,12,opta,defending_non_pen_xg_per_shot_against,0.119,40,2026-12-02
+Ipswich Town,12,opta,defending_set_piece_sp_goals_against,4.0,40,2026-12-02
+Ipswich Town,12,opta,defending_set_piece_sp_shots,56.0,40,2026-12-02
+Ipswich Town,12,opta,defending_set_piece_team_sp_goal_perc_against,16.67,40,2026-12-02
+Ipswich Town,12,opta,defending_set_piece_team_sp_shot_perc_against,28.43,40,2026-12-02
+Ipswich Town,12,opta,defending_set_piece_team_sp_xG_against,4.0,40,2026-12-02
+Ipswich Town,12,opta,defending_set_piece_team_sp_xg_perc_against,16.66,40,2026-12-02
+Ipswich Town,12,opta,defending_shot_conv_against,12.1827,40,2026-12-02
+Ipswich Town,12,opta,defending_shots_in_box_perc_against,66.4975,40,2026-12-02
+Ipswich Town,12,opta,defending_sot_against,67.0,40,2026-12-02
+Ipswich Town,12,opta,defending_total_shots_against,197.0,40,2026-12-02
+Ipswich Town,12,opta,defending_xg_against,24.03,40,2026-12-02
+Ipswich Town,12,opta,defending_xg_per_shot_against,0.122,40,2026-12-02
+Ipswich Town,12,opta,misc_errors_lead_to_goal,5.0,40,2026-12-02
+Ipswich Town,12,opta,misc_errors_lead_to_shot,10.0,40,2026-12-02
+Ipswich Town,12,opta,misc_fouls_lost,136.0,40,2026-12-02
+Ipswich Town,12,opta,misc_fouls_won,136.0,40,2026-12-02
+Ipswich Town,12,opta,misc_opp_reds,1.0,40,2026-12-02
+Ipswich Town,12,opta,misc_opp_yellows,31.0,40,2026-12-02
+Ipswich Town,12,opta,misc_pens_conceded,1.0,40,2026-12-02
+Ipswich Town,12,opta,misc_pens_won,2.0,40,2026-12-02
+Ipswich Town,12,opta,misc_reds,1.0,40,2026-12-02
+Ipswich Town,12,opta,misc_subs_goals,5.0,40,2026-12-02
+Ipswich Town,12,opta,misc_subs_used,56.0,40,2026-12-02
+Ipswich Town,12,opta,misc_yellows,22.0,40,2026-12-02
+Ipswich Town,12,opta,possession_accuracy,82.11,40,2026-12-02
+Ipswich Town,12,opta,possession_aerial_duel_success_perc,46.94,40,2026-12-02
+Ipswich Town,12,opta,possession_backward_pass_perc,16.15,40,2026-12-02
+Ipswich Town,12,opta,possession_blocks,59.0,40,2026-12-02
+Ipswich Town,12,opta,possession_clearances,306.0,40,2026-12-02
+Ipswich Town,12,opta,possession_final_third_passes,1275.0,40,2026-12-02
+Ipswich Town,12,opta,possession_fwd_pass_perc,32.64,40,2026-12-02
+Ipswich Town,12,opta,possession_ground_duel_success_perc,48.56,40,2026-12-02
+Ipswich Town,12,opta,possession_interceptions,122.0,40,2026-12-02
+Ipswich Town,12,opta,possession_left_pass_perc,24.27,40,2026-12-02
+Ipswich Town,12,opta,possession_op_cross_accuracy_perc,27.27,40,2026-12-02
+Ipswich Town,12,opta,possession_op_crosses,121.0,40,2026-12-02
+Ipswich Town,12,opta,possession_passes,5052.0,40,2026-12-02
+Ipswich Town,12,opta,possession_pos_perc,45.041666666666664,40,2026-12-02
+Ipswich Town,12,opta,possession_rec,591.0,40,2026-12-02
+Ipswich Town,12,opta,possession_right_pass_perc,26.94,40,2026-12-02
+Ipswich Town,12,opta,possession_successful_final_third_passes,862.0,40,2026-12-02
+Ipswich Town,12,opta,possession_successful_final_third_passes_perc,67.61,40,2026-12-02
+Ipswich Town,12,opta,possession_successful_long_balls_perc,41.82,40,2026-12-02
+Ipswich Town,12,opta,possession_successful_op_crosses,33.0,40,2026-12-02
+Ipswich Town,12,opta,possession_successful_pass,4148.0,40,2026-12-02
+Ipswich Town,12,opta,possession_through_balls,12.0,40,2026-12-02
+Ipswich Town,12,opta,possession_total_tackles,197.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_build_up_goals,3.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_build_ups,25.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_defensive_actions,347.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_direct_attack_goals,0.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_direct_attacks,16.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_direct_speed_for,1.77,40,2026-12-02
+Ipswich Town,12,opta,sequences_goal_ending_high_turnovers,3.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_high_turnovers,81.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_opposition_passes,4502.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_passes_for,3.44,40,2026-12-02
+Ipswich Town,12,opta,sequences_ppda,13.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_pressed_sequences,135.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_seq_time_for,9.44,40,2026-12-02
+Ipswich Town,12,opta,sequences_shot_ending_high_turnovers,19.0,40,2026-12-02
+Ipswich Town,12,opta,sequences_shot_ending_hto_perc,23.457,40,2026-12-02
+Ipswich Town,12,opta,sequences_start_distance,41.1,40,2026-12-02
+Ipswich Town,12,opta,sequences_ten_plus_passes,115.0,40,2026-12-02
+Leeds,13,opta,attack_goals,17.0,2,2026-12-02
+Leeds,13,opta,attack_goals_in_box_perc,88.235,2,2026-12-02
+Leeds,13,opta,attack_goals_vs_xg,-1.9,2,2026-12-02
+Leeds,13,opta,attack_misc_dfk,6.0,2,2026-12-02
+Leeds,13,opta,attack_misc_dfk_goals,1.0,2,2026-12-02
+Leeds,13,opta,attack_misc_fast_break_goals,1.0,2,2026-12-02
+Leeds,13,opta,attack_misc_fast_break_shots,10.0,2,2026-12-02
+Leeds,13,opta,attack_misc_headed_goals,2.0,2,2026-12-02
+Leeds,13,opta,attack_misc_headed_shots,30.0,2,2026-12-02
+Leeds,13,opta,attack_misc_hit_woodwork,2.0,2,2026-12-02
+Leeds,13,opta,attack_misc_offsides,28.0,2,2026-12-02
+Leeds,13,opta,attack_misc_pen_goals,1.0,2,2026-12-02
+Leeds,13,opta,attack_misc_pens,1.0,2,2026-12-02
+Leeds,13,opta,attack_misc_tch_in_box,266.0,2,2026-12-02
+Leeds,13,opta,attack_non_pen_goals_in_box_perc,87.5,2,2026-12-02
+Leeds,13,opta,attack_non_pen_goals_vs_xg,-2.12,2,2026-12-02
+Leeds,13,opta,attack_non_pen_np_goals,16.0,2,2026-12-02
+Leeds,13,opta,attack_non_pen_np_shots,162.0,2,2026-12-02
+Leeds,13,opta,attack_non_pen_np_sot,50.0,2,2026-12-02
+Leeds,13,opta,attack_non_pen_shot_conv,9.8765,2,2026-12-02
+Leeds,13,opta,attack_non_pen_shots_in_box_perc,66.0494,2,2026-12-02
+Leeds,13,opta,attack_non_pen_team_np_xG,18.12,2,2026-12-02
+Leeds,13,opta,attack_non_pen_xg_per_shot,0.112,2,2026-12-02
+Leeds,13,opta,attack_set_piece_sp_goals,7.0,2,2026-12-02
+Leeds,13,opta,attack_set_piece_sp_shots,71.0,2,2026-12-02
+Leeds,13,opta,attack_set_piece_team_sp_goal_perc,41.18,2,2026-12-02
+Leeds,13,opta,attack_set_piece_team_sp_shot_perc,43.56,2,2026-12-02
+Leeds,13,opta,attack_set_piece_team_sp_xG,8.08,2,2026-12-02
+Leeds,13,opta,attack_set_piece_team_sp_xg_perc,42.72,2,2026-12-02
+Leeds,13,opta,attack_shot_conv,10.4294,2,2026-12-02
+Leeds,13,opta,attack_shots_in_box_perc,66.258,2,2026-12-02
+Leeds,13,opta,attack_sot,51.0,2,2026-12-02
+Leeds,13,opta,attack_total_shots,163.0,2,2026-12-02
+Leeds,13,opta,attack_xg,18.9,2,2026-12-02
+Leeds,13,opta,attack_xg_per_shot,0.116,2,2026-12-02
+Leeds,13,opta,defending_goals_against,9.0,2,2026-12-02
+Leeds,13,opta,defending_goals_in_box_perc_against,88.8889,2,2026-12-02
+Leeds,13,opta,defending_goals_vs_xg_conceded,-4.9,2,2026-12-02
+Leeds,13,opta,defending_misc_dfk_against,5.0,2,2026-12-02
+Leeds,13,opta,defending_misc_dfk_goals_against,0.0,2,2026-12-02
+Leeds,13,opta,defending_misc_fast_break_goals_against,0.0,2,2026-12-02
+Leeds,13,opta,defending_misc_fast_break_shots_against,6.0,2,2026-12-02
+Leeds,13,opta,defending_misc_headed_goals_against,1.0,2,2026-12-02
+Leeds,13,opta,defending_misc_headed_shots_against,31.0,2,2026-12-02
+Leeds,13,opta,defending_misc_offsides_provoked,29.0,2,2026-12-02
+Leeds,13,opta,defending_misc_opp_hit_woodwork,2.0,2,2026-12-02
+Leeds,13,opta,defending_misc_opp_tch_in_box,256.0,2,2026-12-02
+Leeds,13,opta,defending_misc_pen_goals_against,0.0,2,2026-12-02
+Leeds,13,opta,defending_misc_pens_faced,0.0,2,2026-12-02
+Leeds,13,opta,defending_non_pen_goals_in_box_perc_against,88.8889,2,2026-12-02
+Leeds,13,opta,defending_non_pen_goals_vs_xg_against,-4.9,2,2026-12-02
+Leeds,13,opta,defending_non_pen_np_goals_against,9.0,2,2026-12-02
+Leeds,13,opta,defending_non_pen_np_shots_against,154.0,2,2026-12-02
+Leeds,13,opta,defending_non_pen_np_sot_against,49.0,2,2026-12-02
+Leeds,13,opta,defending_non_pen_shot_conv_against,5.8442,2,2026-12-02
+Leeds,13,opta,defending_non_pen_shots_in_box_perc_against,55.1948,2,2026-12-02
+Leeds,13,opta,defending_non_pen_team_np_xG_against,13.9,2,2026-12-02
+Leeds,13,opta,defending_non_pen_xg_per_shot_against,0.09,2,2026-12-02
+Leeds,13,opta,defending_set_piece_sp_goals_against,1.0,2,2026-12-02
+Leeds,13,opta,defending_set_piece_sp_shots,52.0,2,2026-12-02
+Leeds,13,opta,defending_set_piece_team_sp_goal_perc_against,11.11,2,2026-12-02
+Leeds,13,opta,defending_set_piece_team_sp_shot_perc_against,33.77,2,2026-12-02
+Leeds,13,opta,defending_set_piece_team_sp_xG_against,3.68,2,2026-12-02
+Leeds,13,opta,defending_set_piece_team_sp_xg_perc_against,26.47,2,2026-12-02
+Leeds,13,opta,defending_shot_conv_against,5.8442,2,2026-12-02
+Leeds,13,opta,defending_shots_in_box_perc_against,55.1948,2,2026-12-02
+Leeds,13,opta,defending_sot_against,49.0,2,2026-12-02
+Leeds,13,opta,defending_total_shots_against,154.0,2,2026-12-02
+Leeds,13,opta,defending_xg_against,13.9,2,2026-12-02
+Leeds,13,opta,defending_xg_per_shot_against,0.09,2,2026-12-02
+Leeds,13,opta,misc_errors_lead_to_goal,2.0,2,2026-12-02
+Leeds,13,opta,misc_errors_lead_to_shot,7.0,2,2026-12-02
+Leeds,13,opta,misc_fouls_lost,150.0,2,2026-12-02
+Leeds,13,opta,misc_fouls_won,136.0,2,2026-12-02
+Leeds,13,opta,misc_opp_reds,0.0,2,2026-12-02
+Leeds,13,opta,misc_opp_yellows,25.0,2,2026-12-02
+Leeds,13,opta,misc_pens_conceded,0.0,2,2026-12-02
+Leeds,13,opta,misc_pens_won,1.0,2,2026-12-02
+Leeds,13,opta,misc_reds,0.0,2,2026-12-02
+Leeds,13,opta,misc_subs_goals,2.0,2,2026-12-02
+Leeds,13,opta,misc_subs_used,52.0,2,2026-12-02
+Leeds,13,opta,misc_yellows,23.0,2,2026-12-02
+Leeds,13,opta,possession_accuracy,79.03,2,2026-12-02
+Leeds,13,opta,possession_aerial_duel_success_perc,52.6,2,2026-12-02
+Leeds,13,opta,possession_backward_pass_perc,16.01,2,2026-12-02
+Leeds,13,opta,possession_blocks,52.0,2,2026-12-02
+Leeds,13,opta,possession_clearances,371.0,2,2026-12-02
+Leeds,13,opta,possession_final_third_passes,1199.0,2,2026-12-02
+Leeds,13,opta,possession_fwd_pass_perc,36.77,2,2026-12-02
+Leeds,13,opta,possession_ground_duel_success_perc,51.5,2,2026-12-02
+Leeds,13,opta,possession_interceptions,108.0,2,2026-12-02
+Leeds,13,opta,possession_left_pass_perc,24.07,2,2026-12-02
+Leeds,13,opta,possession_op_cross_accuracy_perc,20.71,2,2026-12-02
+Leeds,13,opta,possession_op_crosses,169.0,2,2026-12-02
+Leeds,13,opta,possession_passes,4765.0,2,2026-12-02
+Leeds,13,opta,possession_pos_perc,47.27499961853027,2,2026-12-02
+Leeds,13,opta,possession_rec,561.0,2,2026-12-02
+Leeds,13,opta,possession_right_pass_perc,23.15,2,2026-12-02
+Leeds,13,opta,possession_successful_final_third_passes,704.0,2,2026-12-02
+Leeds,13,opta,possession_successful_final_third_passes_perc,58.72,2,2026-12-02
+Leeds,13,opta,possession_successful_long_balls_perc,42.2,2,2026-12-02
+Leeds,13,opta,possession_successful_op_crosses,35.0,2,2026-12-02
+Leeds,13,opta,possession_successful_pass,3766.0,2,2026-12-02
+Leeds,13,opta,possession_through_balls,14.0,2,2026-12-02
+Leeds,13,opta,possession_total_tackles,200.0,2,2026-12-02
+Leeds,13,opta,sequences_build_up_goals,1.0,2,2026-12-02
+Leeds,13,opta,sequences_build_ups,19.0,2,2026-12-02
+Leeds,13,opta,sequences_defensive_actions,356.0,2,2026-12-02
+Leeds,13,opta,sequences_direct_attack_goals,1.0,2,2026-12-02
+Leeds,13,opta,sequences_direct_attacks,13.0,2,2026-12-02
+Leeds,13,opta,sequences_direct_speed_for,1.94,2,2026-12-02
+Leeds,13,opta,sequences_goal_ending_high_turnovers,1.0,2,2026-12-02
+Leeds,13,opta,sequences_high_turnovers,86.0,2,2026-12-02
+Leeds,13,opta,sequences_opposition_passes,3901.0,2,2026-12-02
+Leeds,13,opta,sequences_passes_for,3.11,2,2026-12-02
+Leeds,13,opta,sequences_ppda,11.0,2,2026-12-02
+Leeds,13,opta,sequences_pressed_sequences,150.0,2,2026-12-02
+Leeds,13,opta,sequences_seq_time_for,8.23,2,2026-12-02
+Leeds,13,opta,sequences_shot_ending_high_turnovers,13.0,2,2026-12-02
+Leeds,13,opta,sequences_shot_ending_hto_perc,15.116,2,2026-12-02
+Leeds,13,opta,sequences_start_distance,41.4,2,2026-12-02
+Leeds,13,opta,sequences_ten_plus_passes,103.0,2,2026-12-02
+Liverpool,14,opta,attack_goals,19.0,14,2026-12-02
+Liverpool,14,opta,attack_goals_in_box_perc,84.211,14,2026-12-02
+Liverpool,14,opta,attack_goals_vs_xg,-2.75,14,2026-12-02
+Liverpool,14,opta,attack_misc_dfk,10.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_dfk_goals,1.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_fast_break_goals,3.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_fast_break_shots,22.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_headed_goals,1.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_headed_shots,27.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_hit_woodwork,2.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_offsides,24.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_pen_goals,1.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_pens,1.0,14,2026-12-02
+Liverpool,14,opta,attack_misc_tch_in_box,385.0,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_goals_in_box_perc,83.3333,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_goals_vs_xg,-2.96,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_np_goals,18.0,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_np_shots,208.0,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_np_sot,60.0,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_shot_conv,8.6538,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_shots_in_box_perc,63.9423,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_team_np_xG,20.96,14,2026-12-02
+Liverpool,14,opta,attack_non_pen_xg_per_shot,0.101,14,2026-12-02
+Liverpool,14,opta,attack_set_piece_sp_goals,2.0,14,2026-12-02
+Liverpool,14,opta,attack_set_piece_sp_shots,57.0,14,2026-12-02
+Liverpool,14,opta,attack_set_piece_team_sp_goal_perc,10.53,14,2026-12-02
+Liverpool,14,opta,attack_set_piece_team_sp_shot_perc,27.27,14,2026-12-02
+Liverpool,14,opta,attack_set_piece_team_sp_xG,5.29,14,2026-12-02
+Liverpool,14,opta,attack_set_piece_team_sp_xg_perc,24.32,14,2026-12-02
+Liverpool,14,opta,attack_shot_conv,9.0909,14,2026-12-02
+Liverpool,14,opta,attack_shots_in_box_perc,64.115,14,2026-12-02
+Liverpool,14,opta,attack_sot,61.0,14,2026-12-02
+Liverpool,14,opta,attack_total_shots,209.0,14,2026-12-02
+Liverpool,14,opta,attack_xg,21.75,14,2026-12-02
+Liverpool,14,opta,attack_xg_per_shot,0.104,14,2026-12-02
+Liverpool,14,opta,defending_goals_against,11.0,14,2026-12-02
+Liverpool,14,opta,defending_goals_in_box_perc_against,81.8182,14,2026-12-02
+Liverpool,14,opta,defending_goals_vs_xg_conceded,-3.53,14,2026-12-02
+Liverpool,14,opta,defending_misc_dfk_against,6.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_dfk_goals_against,0.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_fast_break_goals_against,2.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_fast_break_shots_against,10.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_headed_goals_against,1.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_headed_shots_against,20.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_offsides_provoked,28.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_opp_hit_woodwork,2.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_opp_tch_in_box,299.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_pen_goals_against,2.0,14,2026-12-02
+Liverpool,14,opta,defending_misc_pens_faced,2.0,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_goals_in_box_perc_against,77.7778,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_goals_vs_xg_against,-3.95,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_np_goals_against,9.0,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_np_shots_against,151.0,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_np_sot_against,40.0,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_shot_conv_against,5.9603,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_shots_in_box_perc_against,58.9404,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_team_np_xG_against,12.95,14,2026-12-02
+Liverpool,14,opta,defending_non_pen_xg_per_shot_against,0.086,14,2026-12-02
+Liverpool,14,opta,defending_set_piece_sp_goals_against,0.0,14,2026-12-02
+Liverpool,14,opta,defending_set_piece_sp_shots,38.0,14,2026-12-02
+Liverpool,14,opta,defending_set_piece_team_sp_goal_perc_against,0.0,14,2026-12-02
+Liverpool,14,opta,defending_set_piece_team_sp_shot_perc_against,24.84,14,2026-12-02
+Liverpool,14,opta,defending_set_piece_team_sp_xG_against,2.2,14,2026-12-02
+Liverpool,14,opta,defending_set_piece_team_sp_xg_perc_against,15.14,14,2026-12-02
+Liverpool,14,opta,defending_shot_conv_against,7.1895,14,2026-12-02
+Liverpool,14,opta,defending_shots_in_box_perc_against,59.4771,14,2026-12-02
+Liverpool,14,opta,defending_sot_against,42.0,14,2026-12-02
+Liverpool,14,opta,defending_total_shots_against,153.0,14,2026-12-02
+Liverpool,14,opta,defending_xg_against,14.53,14,2026-12-02
+Liverpool,14,opta,defending_xg_per_shot_against,0.095,14,2026-12-02
+Liverpool,14,opta,misc_errors_lead_to_goal,2.0,14,2026-12-02
+Liverpool,14,opta,misc_errors_lead_to_shot,10.0,14,2026-12-02
+Liverpool,14,opta,misc_fouls_lost,160.0,14,2026-12-02
+Liverpool,14,opta,misc_fouls_won,118.0,14,2026-12-02
+Liverpool,14,opta,misc_opp_reds,3.0,14,2026-12-02
+Liverpool,14,opta,misc_opp_yellows,24.0,14,2026-12-02
+Liverpool,14,opta,misc_pens_conceded,2.0,14,2026-12-02
+Liverpool,14,opta,misc_pens_won,1.0,14,2026-12-02
+Liverpool,14,opta,misc_reds,1.0,14,2026-12-02
+Liverpool,14,opta,misc_subs_goals,1.0,14,2026-12-02
+Liverpool,14,opta,misc_subs_used,55.0,14,2026-12-02
+Liverpool,14,opta,misc_yellows,27.0,14,2026-12-02
+Liverpool,14,opta,possession_accuracy,83.97,14,2026-12-02
+Liverpool,14,opta,possession_aerial_duel_success_perc,57.44,14,2026-12-02
+Liverpool,14,opta,possession_backward_pass_perc,14.52,14,2026-12-02
+Liverpool,14,opta,possession_blocks,53.0,14,2026-12-02
+Liverpool,14,opta,possession_clearances,310.0,14,2026-12-02
+Liverpool,14,opta,possession_final_third_passes,1978.0,14,2026-12-02
+Liverpool,14,opta,possession_fwd_pass_perc,33.37,14,2026-12-02
+Liverpool,14,opta,possession_ground_duel_success_perc,48.03,14,2026-12-02
+Liverpool,14,opta,possession_interceptions,121.0,14,2026-12-02
+Liverpool,14,opta,possession_left_pass_perc,25.37,14,2026-12-02
+Liverpool,14,opta,possession_op_cross_accuracy_perc,16.77,14,2026-12-02
+Liverpool,14,opta,possession_op_crosses,167.0,14,2026-12-02
+Liverpool,14,opta,possession_passes,5688.0,14,2026-12-02
+Liverpool,14,opta,possession_pos_perc,54.63333320617676,14,2026-12-02
+Liverpool,14,opta,possession_rec,580.0,14,2026-12-02
+Liverpool,14,opta,possession_right_pass_perc,26.74,14,2026-12-02
+Liverpool,14,opta,possession_successful_final_third_passes,1507.0,14,2026-12-02
+Liverpool,14,opta,possession_successful_final_third_passes_perc,76.19,14,2026-12-02
+Liverpool,14,opta,possession_successful_long_balls_perc,49.23,14,2026-12-02
+Liverpool,14,opta,possession_successful_op_crosses,28.0,14,2026-12-02
+Liverpool,14,opta,possession_successful_pass,4776.0,14,2026-12-02
+Liverpool,14,opta,possession_through_balls,23.0,14,2026-12-02
+Liverpool,14,opta,possession_total_tackles,184.0,14,2026-12-02
+Liverpool,14,opta,sequences_build_up_goals,4.0,14,2026-12-02
+Liverpool,14,opta,sequences_build_ups,41.0,14,2026-12-02
+Liverpool,14,opta,sequences_defensive_actions,378.0,14,2026-12-02
+Liverpool,14,opta,sequences_direct_attack_goals,3.0,14,2026-12-02
+Liverpool,14,opta,sequences_direct_attacks,34.0,14,2026-12-02
+Liverpool,14,opta,sequences_direct_speed_for,1.97,14,2026-12-02
+Liverpool,14,opta,sequences_goal_ending_high_turnovers,3.0,14,2026-12-02
+Liverpool,14,opta,sequences_high_turnovers,100.0,14,2026-12-02
+Liverpool,14,opta,sequences_opposition_passes,3593.0,14,2026-12-02
+Liverpool,14,opta,sequences_passes_for,3.6,14,2026-12-02
+Liverpool,14,opta,sequences_ppda,9.5,14,2026-12-02
+Liverpool,14,opta,sequences_pressed_sequences,145.0,14,2026-12-02
+Liverpool,14,opta,sequences_seq_time_for,9.92,14,2026-12-02
+Liverpool,14,opta,sequences_shot_ending_high_turnovers,16.0,14,2026-12-02
+Liverpool,14,opta,sequences_shot_ending_hto_perc,16.0,14,2026-12-02
+Liverpool,14,opta,sequences_start_distance,43.9,14,2026-12-02
+Liverpool,14,opta,sequences_ten_plus_passes,131.0,14,2026-12-02
+Man City,15,opta,attack_goals,24.0,43,2026-12-02
+Man City,15,opta,attack_goals_in_box_perc,87.5,43,2026-12-02
+Man City,15,opta,attack_goals_vs_xg,1.02,43,2026-12-02
+Man City,15,opta,attack_misc_dfk,3.0,43,2026-12-02
+Man City,15,opta,attack_misc_dfk_goals,1.0,43,2026-12-02
+Man City,15,opta,attack_misc_fast_break_goals,3.0,43,2026-12-02
+Man City,15,opta,attack_misc_fast_break_shots,13.0,43,2026-12-02
+Man City,15,opta,attack_misc_headed_goals,5.0,43,2026-12-02
+Man City,15,opta,attack_misc_headed_shots,32.0,43,2026-12-02
+Man City,15,opta,attack_misc_hit_woodwork,8.0,43,2026-12-02
+Man City,15,opta,attack_misc_offsides,18.0,43,2026-12-02
+Man City,15,opta,attack_misc_pen_goals,0.0,43,2026-12-02
+Man City,15,opta,attack_misc_pens,0.0,43,2026-12-02
+Man City,15,opta,attack_misc_tch_in_box,453.0,43,2026-12-02
+Man City,15,opta,attack_non_pen_goals_in_box_perc,87.5,43,2026-12-02
+Man City,15,opta,attack_non_pen_goals_vs_xg,1.02,43,2026-12-02
+Man City,15,opta,attack_non_pen_np_goals,24.0,43,2026-12-02
+Man City,15,opta,attack_non_pen_np_shots,180.0,43,2026-12-02
+Man City,15,opta,attack_non_pen_np_sot,62.0,43,2026-12-02
+Man City,15,opta,attack_non_pen_shot_conv,13.3333,43,2026-12-02
+Man City,15,opta,attack_non_pen_shots_in_box_perc,76.6667,43,2026-12-02
+Man City,15,opta,attack_non_pen_team_np_xG,22.98,43,2026-12-02
+Man City,15,opta,attack_non_pen_xg_per_shot,0.128,43,2026-12-02
+Man City,15,opta,attack_set_piece_sp_goals,5.0,43,2026-12-02
+Man City,15,opta,attack_set_piece_sp_shots,49.0,43,2026-12-02
+Man City,15,opta,attack_set_piece_team_sp_goal_perc,20.83,43,2026-12-02
+Man City,15,opta,attack_set_piece_team_sp_shot_perc,27.22,43,2026-12-02
+Man City,15,opta,attack_set_piece_team_sp_xG,4.69,43,2026-12-02
+Man City,15,opta,attack_set_piece_team_sp_xg_perc,20.4,43,2026-12-02
+Man City,15,opta,attack_shot_conv,13.3333,43,2026-12-02
+Man City,15,opta,attack_shots_in_box_perc,76.667,43,2026-12-02
+Man City,15,opta,attack_sot,62.0,43,2026-12-02
+Man City,15,opta,attack_total_shots,180.0,43,2026-12-02
+Man City,15,opta,attack_xg,22.98,43,2026-12-02
+Man City,15,opta,attack_xg_per_shot,0.128,43,2026-12-02
+Man City,15,opta,defending_goals_against,16.0,43,2026-12-02
+Man City,15,opta,defending_goals_in_box_perc_against,93.75,43,2026-12-02
+Man City,15,opta,defending_goals_vs_xg_conceded,0.58,43,2026-12-02
+Man City,15,opta,defending_misc_dfk_against,4.0,43,2026-12-02
+Man City,15,opta,defending_misc_dfk_goals_against,0.0,43,2026-12-02
+Man City,15,opta,defending_misc_fast_break_goals_against,2.0,43,2026-12-02
+Man City,15,opta,defending_misc_fast_break_shots_against,19.0,43,2026-12-02
+Man City,15,opta,defending_misc_headed_goals_against,1.0,43,2026-12-02
+Man City,15,opta,defending_misc_headed_shots_against,23.0,43,2026-12-02
+Man City,15,opta,defending_misc_offsides_provoked,27.0,43,2026-12-02
+Man City,15,opta,defending_misc_opp_hit_woodwork,4.0,43,2026-12-02
+Man City,15,opta,defending_misc_opp_tch_in_box,211.0,43,2026-12-02
+Man City,15,opta,defending_misc_pen_goals_against,1.0,43,2026-12-02
+Man City,15,opta,defending_misc_pens_faced,1.0,43,2026-12-02
+Man City,15,opta,defending_non_pen_goals_in_box_perc_against,93.3333,43,2026-12-02
+Man City,15,opta,defending_non_pen_goals_vs_xg_against,0.37,43,2026-12-02
+Man City,15,opta,defending_non_pen_np_goals_against,15.0,43,2026-12-02
+Man City,15,opta,defending_non_pen_np_shots_against,123.0,43,2026-12-02
+Man City,15,opta,defending_non_pen_np_sot_against,47.0,43,2026-12-02
+Man City,15,opta,defending_non_pen_shot_conv_against,12.1951,43,2026-12-02
+Man City,15,opta,defending_non_pen_shots_in_box_perc_against,68.2927,43,2026-12-02
+Man City,15,opta,defending_non_pen_team_np_xG_against,14.63,43,2026-12-02
+Man City,15,opta,defending_non_pen_xg_per_shot_against,0.119,43,2026-12-02
+Man City,15,opta,defending_set_piece_sp_goals_against,3.0,43,2026-12-02
+Man City,15,opta,defending_set_piece_sp_shots,45.0,43,2026-12-02
+Man City,15,opta,defending_set_piece_team_sp_goal_perc_against,18.75,43,2026-12-02
+Man City,15,opta,defending_set_piece_team_sp_shot_perc_against,36.29,43,2026-12-02
+Man City,15,opta,defending_set_piece_team_sp_xG_against,5.02,43,2026-12-02
+Man City,15,opta,defending_set_piece_team_sp_xg_perc_against,32.6,43,2026-12-02
+Man City,15,opta,defending_shot_conv_against,12.9032,43,2026-12-02
+Man City,15,opta,defending_shots_in_box_perc_against,68.5484,43,2026-12-02
+Man City,15,opta,defending_sot_against,48.0,43,2026-12-02
+Man City,15,opta,defending_total_shots_against,124.0,43,2026-12-02
+Man City,15,opta,defending_xg_against,15.42,43,2026-12-02
+Man City,15,opta,defending_xg_per_shot_against,0.124,43,2026-12-02
+Man City,15,opta,misc_errors_lead_to_goal,6.0,43,2026-12-02
+Man City,15,opta,misc_errors_lead_to_shot,13.0,43,2026-12-02
+Man City,15,opta,misc_fouls_lost,125.0,43,2026-12-02
+Man City,15,opta,misc_fouls_won,174.0,43,2026-12-02
+Man City,15,opta,misc_opp_reds,1.0,43,2026-12-02
+Man City,15,opta,misc_opp_yellows,29.0,43,2026-12-02
+Man City,15,opta,misc_pens_conceded,1.0,43,2026-12-02
+Man City,15,opta,misc_pens_won,0.0,43,2026-12-02
+Man City,15,opta,misc_reds,1.0,43,2026-12-02
+Man City,15,opta,misc_subs_goals,1.0,43,2026-12-02
+Man City,15,opta,misc_subs_used,42.0,43,2026-12-02
+Man City,15,opta,misc_yellows,18.0,43,2026-12-02
+Man City,15,opta,possession_accuracy,88.4,43,2026-12-02
+Man City,15,opta,possession_aerial_duel_success_perc,53.72,43,2026-12-02
+Man City,15,opta,possession_backward_pass_perc,16.76,43,2026-12-02
+Man City,15,opta,possession_blocks,29.0,43,2026-12-02
+Man City,15,opta,possession_clearances,220.0,43,2026-12-02
+Man City,15,opta,possession_final_third_passes,1945.0,43,2026-12-02
+Man City,15,opta,possession_fwd_pass_perc,26.59,43,2026-12-02
+Man City,15,opta,possession_ground_duel_success_perc,50.63,43,2026-12-02
+Man City,15,opta,possession_interceptions,80.0,43,2026-12-02
+Man City,15,opta,possession_left_pass_perc,28.15,43,2026-12-02
+Man City,15,opta,possession_op_cross_accuracy_perc,30.32,43,2026-12-02
+Man City,15,opta,possession_op_crosses,155.0,43,2026-12-02
+Man City,15,opta,possession_passes,7353.0,43,2026-12-02
+Man City,15,opta,possession_pos_perc,63.09166590372721,43,2026-12-02
+Man City,15,opta,possession_rec,528.0,43,2026-12-02
+Man City,15,opta,possession_right_pass_perc,28.51,43,2026-12-02
+Man City,15,opta,possession_successful_final_third_passes,1568.0,43,2026-12-02
+Man City,15,opta,possession_successful_final_third_passes_perc,80.62,43,2026-12-02
+Man City,15,opta,possession_successful_long_balls_perc,50.1,43,2026-12-02
+Man City,15,opta,possession_successful_op_crosses,47.0,43,2026-12-02
+Man City,15,opta,possession_successful_pass,6500.0,43,2026-12-02
+Man City,15,opta,possession_through_balls,41.0,43,2026-12-02
+Man City,15,opta,possession_total_tackles,164.0,43,2026-12-02
+Man City,15,opta,sequences_build_up_goals,6.0,43,2026-12-02
+Man City,15,opta,sequences_build_ups,58.0,43,2026-12-02
+Man City,15,opta,sequences_defensive_actions,314.0,43,2026-12-02
+Man City,15,opta,sequences_direct_attack_goals,2.0,43,2026-12-02
+Man City,15,opta,sequences_direct_attacks,17.0,43,2026-12-02
+Man City,15,opta,sequences_direct_speed_for,1.53,43,2026-12-02
+Man City,15,opta,sequences_goal_ending_high_turnovers,3.0,43,2026-12-02
+Man City,15,opta,sequences_high_turnovers,89.0,43,2026-12-02
+Man City,15,opta,sequences_opposition_passes,3239.0,43,2026-12-02
+Man City,15,opta,sequences_passes_for,4.71,43,2026-12-02
+Man City,15,opta,sequences_ppda,10.3,43,2026-12-02
+Man City,15,opta,sequences_pressed_sequences,125.0,43,2026-12-02
+Man City,15,opta,sequences_seq_time_for,13.37,43,2026-12-02
+Man City,15,opta,sequences_shot_ending_high_turnovers,13.0,43,2026-12-02
+Man City,15,opta,sequences_shot_ending_hto_perc,14.607,43,2026-12-02
+Man City,15,opta,sequences_start_distance,43.1,43,2026-12-02
+Man City,15,opta,sequences_ten_plus_passes,235.0,43,2026-12-02
+Man Utd,16,opta,attack_goals,14.0,1,2026-12-02
+Man Utd,16,opta,attack_goals_in_box_perc,71.429,1,2026-12-02
+Man Utd,16,opta,attack_goals_vs_xg,-6.63,1,2026-12-02
+Man Utd,16,opta,attack_misc_dfk,6.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_dfk_goals,0.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_fast_break_goals,2.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_fast_break_shots,21.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_headed_goals,2.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_headed_shots,35.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_hit_woodwork,10.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_offsides,23.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_pen_goals,2.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_pens,2.0,1,2026-12-02
+Man Utd,16,opta,attack_misc_tch_in_box,358.0,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_goals_in_box_perc,66.6667,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_goals_vs_xg,-7.05,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_np_goals,12.0,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_np_shots,226.0,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_np_sot,63.0,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_shot_conv,5.3097,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_shots_in_box_perc,54.8673,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_team_np_xG,19.05,1,2026-12-02
+Man Utd,16,opta,attack_non_pen_xg_per_shot,0.084,1,2026-12-02
+Man Utd,16,opta,attack_set_piece_sp_goals,1.0,1,2026-12-02
+Man Utd,16,opta,attack_set_piece_sp_shots,65.0,1,2026-12-02
+Man Utd,16,opta,attack_set_piece_team_sp_goal_perc,7.14,1,2026-12-02
+Man Utd,16,opta,attack_set_piece_team_sp_shot_perc,28.51,1,2026-12-02
+Man Utd,16,opta,attack_set_piece_team_sp_xG,3.61,1,2026-12-02
+Man Utd,16,opta,attack_set_piece_team_sp_xg_perc,17.48,1,2026-12-02
+Man Utd,16,opta,attack_shot_conv,6.1404,1,2026-12-02
+Man Utd,16,opta,attack_shots_in_box_perc,55.263,1,2026-12-02
+Man Utd,16,opta,attack_sot,65.0,1,2026-12-02
+Man Utd,16,opta,attack_total_shots,228.0,1,2026-12-02
+Man Utd,16,opta,attack_xg,20.63,1,2026-12-02
+Man Utd,16,opta,attack_xg_per_shot,0.09,1,2026-12-02
+Man Utd,16,opta,defending_goals_against,27.0,1,2026-12-02
+Man Utd,16,opta,defending_goals_in_box_perc_against,85.1852,1,2026-12-02
+Man Utd,16,opta,defending_goals_vs_xg_conceded,2.36,1,2026-12-02
+Man Utd,16,opta,defending_misc_dfk_against,2.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_dfk_goals_against,1.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_fast_break_goals_against,1.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_fast_break_shots_against,18.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_headed_goals_against,2.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_headed_shots_against,22.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_offsides_provoked,17.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_opp_hit_woodwork,0.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_opp_tch_in_box,308.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_pen_goals_against,2.0,1,2026-12-02
+Man Utd,16,opta,defending_misc_pens_faced,2.0,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_goals_in_box_perc_against,84.0,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_goals_vs_xg_against,1.94,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_np_goals_against,25.0,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_np_shots_against,156.0,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_np_sot_against,64.0,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_shot_conv_against,16.0256,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_shots_in_box_perc_against,73.0769,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_team_np_xG_against,23.06,1,2026-12-02
+Man Utd,16,opta,defending_non_pen_xg_per_shot_against,0.148,1,2026-12-02
+Man Utd,16,opta,defending_set_piece_sp_goals_against,8.0,1,2026-12-02
+Man Utd,16,opta,defending_set_piece_sp_shots,49.0,1,2026-12-02
+Man Utd,16,opta,defending_set_piece_team_sp_goal_perc_against,29.63,1,2026-12-02
+Man Utd,16,opta,defending_set_piece_team_sp_shot_perc_against,31.01,1,2026-12-02
+Man Utd,16,opta,defending_set_piece_team_sp_xG_against,6.54,1,2026-12-02
+Man Utd,16,opta,defending_set_piece_team_sp_xg_perc_against,26.54,1,2026-12-02
+Man Utd,16,opta,defending_shot_conv_against,17.0886,1,2026-12-02
+Man Utd,16,opta,defending_shots_in_box_perc_against,73.4177,1,2026-12-02
+Man Utd,16,opta,defending_sot_against,66.0,1,2026-12-02
+Man Utd,16,opta,defending_total_shots_against,158.0,1,2026-12-02
+Man Utd,16,opta,defending_xg_against,24.64,1,2026-12-02
+Man Utd,16,opta,defending_xg_per_shot_against,0.156,1,2026-12-02
+Man Utd,16,opta,misc_errors_lead_to_goal,4.0,1,2026-12-02
+Man Utd,16,opta,misc_errors_lead_to_shot,11.0,1,2026-12-02
+Man Utd,16,opta,misc_fouls_lost,134.0,1,2026-12-02
+Man Utd,16,opta,misc_fouls_won,140.0,1,2026-12-02
+Man Utd,16,opta,misc_opp_reds,2.0,1,2026-12-02
+Man Utd,16,opta,misc_opp_yellows,23.0,1,2026-12-02
+Man Utd,16,opta,misc_pens_conceded,2.0,1,2026-12-02
+Man Utd,16,opta,misc_pens_won,2.0,1,2026-12-02
+Man Utd,16,opta,misc_reds,2.0,1,2026-12-02
+Man Utd,16,opta,misc_subs_goals,3.0,1,2026-12-02
+Man Utd,16,opta,misc_subs_used,51.0,1,2026-12-02
+Man Utd,16,opta,misc_yellows,24.0,1,2026-12-02
+Man Utd,16,opta,possession_accuracy,84.76,1,2026-12-02
+Man Utd,16,opta,possession_aerial_duel_success_perc,49.23,1,2026-12-02
+Man Utd,16,opta,possession_backward_pass_perc,15.96,1,2026-12-02
+Man Utd,16,opta,possession_blocks,45.0,1,2026-12-02
+Man Utd,16,opta,possession_clearances,234.0,1,2026-12-02
+Man Utd,16,opta,possession_final_third_passes,1896.0,1,2026-12-02
+Man Utd,16,opta,possession_fwd_pass_perc,31.26,1,2026-12-02
+Man Utd,16,opta,possession_ground_duel_success_perc,51.67,1,2026-12-02
+Man Utd,16,opta,possession_interceptions,141.0,1,2026-12-02
+Man Utd,16,opta,possession_left_pass_perc,26.17,1,2026-12-02
+Man Utd,16,opta,possession_op_cross_accuracy_perc,20.9,1,2026-12-02
+Man Utd,16,opta,possession_op_crosses,177.0,1,2026-12-02
+Man Utd,16,opta,possession_passes,6091.0,1,2026-12-02
+Man Utd,16,opta,possession_pos_perc,53.76666673024496,1,2026-12-02
+Man Utd,16,opta,possession_rec,631.0,1,2026-12-02
+Man Utd,16,opta,possession_right_pass_perc,26.61,1,2026-12-02
+Man Utd,16,opta,possession_successful_final_third_passes,1478.0,1,2026-12-02
+Man Utd,16,opta,possession_successful_final_third_passes_perc,77.95,1,2026-12-02
+Man Utd,16,opta,possession_successful_long_balls_perc,42.45,1,2026-12-02
+Man Utd,16,opta,possession_successful_op_crosses,37.0,1,2026-12-02
+Man Utd,16,opta,possession_successful_pass,5163.0,1,2026-12-02
+Man Utd,16,opta,possession_through_balls,28.0,1,2026-12-02
+Man Utd,16,opta,possession_total_tackles,210.0,1,2026-12-02
+Man Utd,16,opta,sequences_build_up_goals,1.0,1,2026-12-02
+Man Utd,16,opta,sequences_build_ups,40.0,1,2026-12-02
+Man Utd,16,opta,sequences_defensive_actions,308.0,1,2026-12-02
+Man Utd,16,opta,sequences_direct_attack_goals,1.0,1,2026-12-02
+Man Utd,16,opta,sequences_direct_attacks,26.0,1,2026-12-02
+Man Utd,16,opta,sequences_direct_speed_for,1.89,1,2026-12-02
+Man Utd,16,opta,sequences_goal_ending_high_turnovers,0.0,1,2026-12-02
+Man Utd,16,opta,sequences_high_turnovers,81.0,1,2026-12-02
+Man Utd,16,opta,sequences_opposition_passes,3869.0,1,2026-12-02
+Man Utd,16,opta,sequences_passes_for,3.77,1,2026-12-02
+Man Utd,16,opta,sequences_ppda,12.6,1,2026-12-02
+Man Utd,16,opta,sequences_pressed_sequences,136.0,1,2026-12-02
+Man Utd,16,opta,sequences_seq_time_for,9.97,1,2026-12-02
+Man Utd,16,opta,sequences_shot_ending_high_turnovers,14.0,1,2026-12-02
+Man Utd,16,opta,sequences_shot_ending_hto_perc,17.284,1,2026-12-02
+Man Utd,16,opta,sequences_start_distance,41.0,1,2026-12-02
+Man Utd,16,opta,sequences_ten_plus_passes,137.0,1,2026-12-02
+Newcastle,17,opta,attack_goals,16.0,4,2026-12-02
+Newcastle,17,opta,attack_goals_in_box_perc,81.25,4,2026-12-02
+Newcastle,17,opta,attack_goals_vs_xg,1.79,4,2026-12-02
+Newcastle,17,opta,attack_misc_dfk,4.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_dfk_goals,0.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_fast_break_goals,3.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_fast_break_shots,10.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_headed_goals,0.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_headed_shots,19.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_hit_woodwork,4.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_offsides,28.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_pen_goals,1.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_pens,2.0,4,2026-12-02
+Newcastle,17,opta,attack_misc_tch_in_box,268.0,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_goals_in_box_perc,80.0,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_goals_vs_xg,2.37,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_np_goals,15.0,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_np_shots,138.0,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_np_sot,37.0,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_shot_conv,10.8696,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_shots_in_box_perc,57.2464,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_team_np_xG,12.63,4,2026-12-02
+Newcastle,17,opta,attack_non_pen_xg_per_shot,0.092,4,2026-12-02
+Newcastle,17,opta,attack_set_piece_sp_goals,3.0,4,2026-12-02
+Newcastle,17,opta,attack_set_piece_sp_shots,36.0,4,2026-12-02
+Newcastle,17,opta,attack_set_piece_team_sp_goal_perc,18.75,4,2026-12-02
+Newcastle,17,opta,attack_set_piece_team_sp_shot_perc,25.71,4,2026-12-02
+Newcastle,17,opta,attack_set_piece_team_sp_xG,2.97,4,2026-12-02
+Newcastle,17,opta,attack_set_piece_team_sp_xg_perc,20.93,4,2026-12-02
+Newcastle,17,opta,attack_shot_conv,11.4286,4,2026-12-02
+Newcastle,17,opta,attack_shots_in_box_perc,57.857,4,2026-12-02
+Newcastle,17,opta,attack_sot,39.0,4,2026-12-02
+Newcastle,17,opta,attack_total_shots,140.0,4,2026-12-02
+Newcastle,17,opta,attack_xg,14.21,4,2026-12-02
+Newcastle,17,opta,attack_xg_per_shot,0.101,4,2026-12-02
+Newcastle,17,opta,defending_goals_against,18.0,4,2026-12-02
+Newcastle,17,opta,defending_goals_in_box_perc_against,77.7778,4,2026-12-02
+Newcastle,17,opta,defending_goals_vs_xg_conceded,-1.94,4,2026-12-02
+Newcastle,17,opta,defending_misc_dfk_against,6.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_dfk_goals_against,0.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_fast_break_goals_against,0.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_fast_break_shots_against,22.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_headed_goals_against,2.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_headed_shots_against,27.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_offsides_provoked,22.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_opp_hit_woodwork,4.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_opp_tch_in_box,343.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_pen_goals_against,2.0,4,2026-12-02
+Newcastle,17,opta,defending_misc_pens_faced,2.0,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_goals_in_box_perc_against,75.0,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_goals_vs_xg_against,-2.37,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_np_goals_against,16.0,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_np_shots_against,202.0,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_np_sot_against,61.0,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_shot_conv_against,7.9208,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_shots_in_box_perc_against,59.4059,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_team_np_xG_against,18.37,4,2026-12-02
+Newcastle,17,opta,defending_non_pen_xg_per_shot_against,0.091,4,2026-12-02
+Newcastle,17,opta,defending_set_piece_sp_goals_against,3.0,4,2026-12-02
+Newcastle,17,opta,defending_set_piece_sp_shots,65.0,4,2026-12-02
+Newcastle,17,opta,defending_set_piece_team_sp_goal_perc_against,16.67,4,2026-12-02
+Newcastle,17,opta,defending_set_piece_team_sp_shot_perc_against,31.86,4,2026-12-02
+Newcastle,17,opta,defending_set_piece_team_sp_xG_against,5.75,4,2026-12-02
+Newcastle,17,opta,defending_set_piece_team_sp_xg_perc_against,28.82,4,2026-12-02
+Newcastle,17,opta,defending_shot_conv_against,8.8235,4,2026-12-02
+Newcastle,17,opta,defending_shots_in_box_perc_against,59.8039,4,2026-12-02
+Newcastle,17,opta,defending_sot_against,63.0,4,2026-12-02
+Newcastle,17,opta,defending_total_shots_against,204.0,4,2026-12-02
+Newcastle,17,opta,defending_xg_against,19.94,4,2026-12-02
+Newcastle,17,opta,defending_xg_per_shot_against,0.098,4,2026-12-02
+Newcastle,17,opta,misc_errors_lead_to_goal,5.0,4,2026-12-02
+Newcastle,17,opta,misc_errors_lead_to_shot,20.0,4,2026-12-02
+Newcastle,17,opta,misc_fouls_lost,153.0,4,2026-12-02
+Newcastle,17,opta,misc_fouls_won,128.0,4,2026-12-02
+Newcastle,17,opta,misc_opp_reds,0.0,4,2026-12-02
+Newcastle,17,opta,misc_opp_yellows,27.0,4,2026-12-02
+Newcastle,17,opta,misc_pens_conceded,2.0,4,2026-12-02
+Newcastle,17,opta,misc_pens_won,2.0,4,2026-12-02
+Newcastle,17,opta,misc_reds,1.0,4,2026-12-02
+Newcastle,17,opta,misc_subs_goals,3.0,4,2026-12-02
+Newcastle,17,opta,misc_subs_used,55.0,4,2026-12-02
+Newcastle,17,opta,misc_yellows,33.0,4,2026-12-02
+Newcastle,17,opta,possession_accuracy,79.76,4,2026-12-02
+Newcastle,17,opta,possession_aerial_duel_success_perc,54.09,4,2026-12-02
+Newcastle,17,opta,possession_backward_pass_perc,15.76,4,2026-12-02
+Newcastle,17,opta,possession_blocks,66.0,4,2026-12-02
+Newcastle,17,opta,possession_clearances,384.0,4,2026-12-02
+Newcastle,17,opta,possession_final_third_passes,1282.0,4,2026-12-02
+Newcastle,17,opta,possession_fwd_pass_perc,34.8,4,2026-12-02
+Newcastle,17,opta,possession_ground_duel_success_perc,46.15,4,2026-12-02
+Newcastle,17,opta,possession_interceptions,86.0,4,2026-12-02
+Newcastle,17,opta,possession_left_pass_perc,23.97,4,2026-12-02
+Newcastle,17,opta,possession_op_cross_accuracy_perc,21.6,4,2026-12-02
+Newcastle,17,opta,possession_op_crosses,125.0,4,2026-12-02
+Newcastle,17,opta,possession_passes,4739.0,4,2026-12-02
+Newcastle,17,opta,possession_pos_perc,47.74166742960612,4,2026-12-02
+Newcastle,17,opta,possession_rec,554.0,4,2026-12-02
+Newcastle,17,opta,possession_right_pass_perc,25.47,4,2026-12-02
+Newcastle,17,opta,possession_successful_final_third_passes,875.0,4,2026-12-02
+Newcastle,17,opta,possession_successful_final_third_passes_perc,68.25,4,2026-12-02
+Newcastle,17,opta,possession_successful_long_balls_perc,34.79,4,2026-12-02
+Newcastle,17,opta,possession_successful_op_crosses,27.0,4,2026-12-02
+Newcastle,17,opta,possession_successful_pass,3780.0,4,2026-12-02
+Newcastle,17,opta,possession_through_balls,22.0,4,2026-12-02
+Newcastle,17,opta,possession_total_tackles,165.0,4,2026-12-02
+Newcastle,17,opta,sequences_build_up_goals,1.0,4,2026-12-02
+Newcastle,17,opta,sequences_build_ups,26.0,4,2026-12-02
+Newcastle,17,opta,sequences_defensive_actions,330.0,4,2026-12-02
+Newcastle,17,opta,sequences_direct_attack_goals,2.0,4,2026-12-02
+Newcastle,17,opta,sequences_direct_attacks,14.0,4,2026-12-02
+Newcastle,17,opta,sequences_direct_speed_for,1.79,4,2026-12-02
+Newcastle,17,opta,sequences_goal_ending_high_turnovers,3.0,4,2026-12-02
+Newcastle,17,opta,sequences_high_turnovers,71.0,4,2026-12-02
+Newcastle,17,opta,sequences_opposition_passes,3631.0,4,2026-12-02
+Newcastle,17,opta,sequences_passes_for,3.17,4,2026-12-02
+Newcastle,17,opta,sequences_ppda,11.0,4,2026-12-02
+Newcastle,17,opta,sequences_pressed_sequences,130.0,4,2026-12-02
+Newcastle,17,opta,sequences_seq_time_for,8.89,4,2026-12-02
+Newcastle,17,opta,sequences_shot_ending_high_turnovers,14.0,4,2026-12-02
+Newcastle,17,opta,sequences_shot_ending_hto_perc,19.718,4,2026-12-02
+Newcastle,17,opta,sequences_start_distance,41.8,4,2026-12-02
+Newcastle,17,opta,sequences_ten_plus_passes,97.0,4,2026-12-02
+Nott'm Forest,18,opta,attack_goals,12.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_goals_in_box_perc,91.667,17,2026-12-02
+Nott'm Forest,18,opta,attack_goals_vs_xg,-6.75,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_dfk,7.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_dfk_goals,0.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_fast_break_goals,2.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_fast_break_shots,20.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_headed_goals,0.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_headed_shots,31.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_hit_woodwork,7.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_offsides,19.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_pen_goals,2.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_pens,2.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_misc_tch_in_box,274.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_goals_in_box_perc,90.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_goals_vs_xg,-7.17,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_np_goals,10.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_np_shots,189.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_np_sot,42.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_shot_conv,5.291,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_shots_in_box_perc,60.3175,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_team_np_xG,17.17,17,2026-12-02
+Nott'm Forest,18,opta,attack_non_pen_xg_per_shot,0.091,17,2026-12-02
+Nott'm Forest,18,opta,attack_set_piece_sp_goals,0.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_set_piece_sp_shots,68.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_set_piece_team_sp_goal_perc,0.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_set_piece_team_sp_shot_perc,35.6,17,2026-12-02
+Nott'm Forest,18,opta,attack_set_piece_team_sp_xG,5.26,17,2026-12-02
+Nott'm Forest,18,opta,attack_set_piece_team_sp_xg_perc,28.06,17,2026-12-02
+Nott'm Forest,18,opta,attack_shot_conv,6.2827,17,2026-12-02
+Nott'm Forest,18,opta,attack_shots_in_box_perc,60.733,17,2026-12-02
+Nott'm Forest,18,opta,attack_sot,44.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_total_shots,191.0,17,2026-12-02
+Nott'm Forest,18,opta,attack_xg,18.75,17,2026-12-02
+Nott'm Forest,18,opta,attack_xg_per_shot,0.098,17,2026-12-02
+Nott'm Forest,18,opta,defending_goals_against,17.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_goals_in_box_perc_against,82.3529,17,2026-12-02
+Nott'm Forest,18,opta,defending_goals_vs_xg_conceded,1.9,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_dfk_against,6.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_dfk_goals_against,1.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_fast_break_goals_against,2.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_fast_break_shots_against,9.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_headed_goals_against,3.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_headed_shots_against,29.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_offsides_provoked,17.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_opp_hit_woodwork,1.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_opp_tch_in_box,246.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_pen_goals_against,0.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_misc_pens_faced,0.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_goals_in_box_perc_against,82.3529,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_goals_vs_xg_against,1.9,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_np_goals_against,17.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_np_shots_against,128.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_np_sot_against,41.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_shot_conv_against,13.2813,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_shots_in_box_perc_against,65.625,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_team_np_xG_against,15.1,17,2026-12-02
+Nott'm Forest,18,opta,defending_non_pen_xg_per_shot_against,0.118,17,2026-12-02
+Nott'm Forest,18,opta,defending_set_piece_sp_goals_against,3.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_set_piece_sp_shots,43.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_set_piece_team_sp_goal_perc_against,17.65,17,2026-12-02
+Nott'm Forest,18,opta,defending_set_piece_team_sp_shot_perc_against,33.59,17,2026-12-02
+Nott'm Forest,18,opta,defending_set_piece_team_sp_xG_against,3.59,17,2026-12-02
+Nott'm Forest,18,opta,defending_set_piece_team_sp_xg_perc_against,23.81,17,2026-12-02
+Nott'm Forest,18,opta,defending_shot_conv_against,13.2813,17,2026-12-02
+Nott'm Forest,18,opta,defending_shots_in_box_perc_against,65.625,17,2026-12-02
+Nott'm Forest,18,opta,defending_sot_against,41.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_total_shots_against,128.0,17,2026-12-02
+Nott'm Forest,18,opta,defending_xg_against,15.1,17,2026-12-02
+Nott'm Forest,18,opta,defending_xg_per_shot_against,0.118,17,2026-12-02
+Nott'm Forest,18,opta,misc_errors_lead_to_goal,2.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_errors_lead_to_shot,7.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_fouls_lost,168.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_fouls_won,125.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_opp_reds,0.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_opp_yellows,18.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_pens_conceded,0.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_pens_won,2.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_reds,0.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_subs_goals,1.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_subs_used,47.0,17,2026-12-02
+Nott'm Forest,18,opta,misc_yellows,29.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_accuracy,77.74,17,2026-12-02
+Nott'm Forest,18,opta,possession_aerial_duel_success_perc,50.52,17,2026-12-02
+Nott'm Forest,18,opta,possession_backward_pass_perc,15.81,17,2026-12-02
+Nott'm Forest,18,opta,possession_blocks,38.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_clearances,321.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_final_third_passes,1326.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_fwd_pass_perc,37.33,17,2026-12-02
+Nott'm Forest,18,opta,possession_ground_duel_success_perc,48.37,17,2026-12-02
+Nott'm Forest,18,opta,possession_interceptions,91.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_left_pass_perc,23.3,17,2026-12-02
+Nott'm Forest,18,opta,possession_op_cross_accuracy_perc,24.11,17,2026-12-02
+Nott'm Forest,18,opta,possession_op_crosses,141.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_passes,4541.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_pos_perc,44.558333237965904,17,2026-12-02
+Nott'm Forest,18,opta,possession_rec,618.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_right_pass_perc,23.56,17,2026-12-02
+Nott'm Forest,18,opta,possession_successful_final_third_passes,895.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_successful_final_third_passes_perc,67.5,17,2026-12-02
+Nott'm Forest,18,opta,possession_successful_long_balls_perc,42.44,17,2026-12-02
+Nott'm Forest,18,opta,possession_successful_op_crosses,34.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_successful_pass,3530.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_through_balls,22.0,17,2026-12-02
+Nott'm Forest,18,opta,possession_total_tackles,225.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_build_up_goals,0.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_build_ups,10.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_defensive_actions,341.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_direct_attack_goals,2.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_direct_attacks,24.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_direct_speed_for,1.9,17,2026-12-02
+Nott'm Forest,18,opta,sequences_goal_ending_high_turnovers,2.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_high_turnovers,78.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_opposition_passes,4319.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_passes_for,2.91,17,2026-12-02
+Nott'm Forest,18,opta,sequences_ppda,12.7,17,2026-12-02
+Nott'm Forest,18,opta,sequences_pressed_sequences,120.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_seq_time_for,7.68,17,2026-12-02
+Nott'm Forest,18,opta,sequences_shot_ending_high_turnovers,16.0,17,2026-12-02
+Nott'm Forest,18,opta,sequences_shot_ending_hto_perc,20.513,17,2026-12-02
+Nott'm Forest,18,opta,sequences_start_distance,41.5,17,2026-12-02
+Nott'm Forest,18,opta,sequences_ten_plus_passes,69.0,17,2026-12-02
+Spurs,19,opta,attack_goals,14.0,6,2026-12-02
+Spurs,19,opta,attack_goals_in_box_perc,57.143,6,2026-12-02
+Spurs,19,opta,attack_goals_vs_xg,-2.44,6,2026-12-02
+Spurs,19,opta,attack_misc_dfk,8.0,6,2026-12-02
+Spurs,19,opta,attack_misc_dfk_goals,0.0,6,2026-12-02
+Spurs,19,opta,attack_misc_fast_break_goals,0.0,6,2026-12-02
+Spurs,19,opta,attack_misc_fast_break_shots,4.0,6,2026-12-02
+Spurs,19,opta,attack_misc_headed_goals,4.0,6,2026-12-02
+Spurs,19,opta,attack_misc_headed_shots,31.0,6,2026-12-02
+Spurs,19,opta,attack_misc_hit_woodwork,2.0,6,2026-12-02
+Spurs,19,opta,attack_misc_offsides,28.0,6,2026-12-02
+Spurs,19,opta,attack_misc_pen_goals,0.0,6,2026-12-02
+Spurs,19,opta,attack_misc_pens,0.0,6,2026-12-02
+Spurs,19,opta,attack_misc_tch_in_box,389.0,6,2026-12-02
+Spurs,19,opta,attack_non_pen_goals_in_box_perc,57.1429,6,2026-12-02
+Spurs,19,opta,attack_non_pen_goals_vs_xg,-2.44,6,2026-12-02
+Spurs,19,opta,attack_non_pen_np_goals,14.0,6,2026-12-02
+Spurs,19,opta,attack_non_pen_np_shots,182.0,6,2026-12-02
+Spurs,19,opta,attack_non_pen_np_sot,56.0,6,2026-12-02
+Spurs,19,opta,attack_non_pen_shot_conv,7.6923,6,2026-12-02
+Spurs,19,opta,attack_non_pen_shots_in_box_perc,64.8352,6,2026-12-02
+Spurs,19,opta,attack_non_pen_team_np_xG,16.44,6,2026-12-02
+Spurs,19,opta,attack_non_pen_xg_per_shot,0.09,6,2026-12-02
+Spurs,19,opta,attack_set_piece_sp_goals,4.0,6,2026-12-02
+Spurs,19,opta,attack_set_piece_sp_shots,60.0,6,2026-12-02
+Spurs,19,opta,attack_set_piece_team_sp_goal_perc,28.57,6,2026-12-02
+Spurs,19,opta,attack_set_piece_team_sp_shot_perc,32.97,6,2026-12-02
+Spurs,19,opta,attack_set_piece_team_sp_xG,4.57,6,2026-12-02
+Spurs,19,opta,attack_set_piece_team_sp_xg_perc,27.8,6,2026-12-02
+Spurs,19,opta,attack_shot_conv,7.6923,6,2026-12-02
+Spurs,19,opta,attack_shots_in_box_perc,64.835,6,2026-12-02
+Spurs,19,opta,attack_sot,56.0,6,2026-12-02
+Spurs,19,opta,attack_total_shots,182.0,6,2026-12-02
+Spurs,19,opta,attack_xg,16.44,6,2026-12-02
+Spurs,19,opta,attack_xg_per_shot,0.09,6,2026-12-02
+Spurs,19,opta,defending_goals_against,11.0,6,2026-12-02
+Spurs,19,opta,defending_goals_in_box_perc_against,90.9091,6,2026-12-02
+Spurs,19,opta,defending_goals_vs_xg_conceded,-2.19,6,2026-12-02
+Spurs,19,opta,defending_misc_dfk_against,5.0,6,2026-12-02
+Spurs,19,opta,defending_misc_dfk_goals_against,0.0,6,2026-12-02
+Spurs,19,opta,defending_misc_fast_break_goals_against,1.0,6,2026-12-02
+Spurs,19,opta,defending_misc_fast_break_shots_against,13.0,6,2026-12-02
+Spurs,19,opta,defending_misc_headed_goals_against,0.0,6,2026-12-02
+Spurs,19,opta,defending_misc_headed_shots_against,28.0,6,2026-12-02
+Spurs,19,opta,defending_misc_offsides_provoked,19.0,6,2026-12-02
+Spurs,19,opta,defending_misc_opp_hit_woodwork,1.0,6,2026-12-02
+Spurs,19,opta,defending_misc_opp_tch_in_box,230.0,6,2026-12-02
+Spurs,19,opta,defending_misc_pen_goals_against,0.0,6,2026-12-02
+Spurs,19,opta,defending_misc_pens_faced,1.0,6,2026-12-02
+Spurs,19,opta,defending_non_pen_goals_in_box_perc_against,81.8182,6,2026-12-02
+Spurs,19,opta,defending_non_pen_goals_vs_xg_against,-1.4,6,2026-12-02
+Spurs,19,opta,defending_non_pen_np_goals_against,11.0,6,2026-12-02
+Spurs,19,opta,defending_non_pen_np_shots_against,142.0,6,2026-12-02
+Spurs,19,opta,defending_non_pen_np_sot_against,39.0,6,2026-12-02
+Spurs,19,opta,defending_non_pen_shot_conv_against,7.7465,6,2026-12-02
+Spurs,19,opta,defending_non_pen_shots_in_box_perc_against,67.6056,6,2026-12-02
+Spurs,19,opta,defending_non_pen_team_np_xG_against,12.4,6,2026-12-02
+Spurs,19,opta,defending_non_pen_xg_per_shot_against,0.087,6,2026-12-02
+Spurs,19,opta,defending_set_piece_sp_goals_against,3.0,6,2026-12-02
+Spurs,19,opta,defending_set_piece_sp_shots,46.0,6,2026-12-02
+Spurs,19,opta,defending_set_piece_team_sp_goal_perc_against,27.27,6,2026-12-02
+Spurs,19,opta,defending_set_piece_team_sp_shot_perc_against,32.17,6,2026-12-02
+Spurs,19,opta,defending_set_piece_team_sp_xG_against,4.19,6,2026-12-02
+Spurs,19,opta,defending_set_piece_team_sp_xg_perc_against,31.78,6,2026-12-02
+Spurs,19,opta,defending_shot_conv_against,7.6923,6,2026-12-02
+Spurs,19,opta,defending_shots_in_box_perc_against,67.8322,6,2026-12-02
+Spurs,19,opta,defending_sot_against,39.0,6,2026-12-02
+Spurs,19,opta,defending_total_shots_against,143.0,6,2026-12-02
+Spurs,19,opta,defending_xg_against,13.19,6,2026-12-02
+Spurs,19,opta,defending_xg_per_shot_against,0.092,6,2026-12-02
+Spurs,19,opta,misc_errors_lead_to_goal,2.0,6,2026-12-02
+Spurs,19,opta,misc_errors_lead_to_shot,14.0,6,2026-12-02
+Spurs,19,opta,misc_fouls_lost,160.0,6,2026-12-02
+Spurs,19,opta,misc_fouls_won,152.0,6,2026-12-02
+Spurs,19,opta,misc_opp_reds,3.0,6,2026-12-02
+Spurs,19,opta,misc_opp_yellows,24.0,6,2026-12-02
+Spurs,19,opta,misc_pens_conceded,1.0,6,2026-12-02
+Spurs,19,opta,misc_pens_won,0.0,6,2026-12-02
+Spurs,19,opta,misc_reds,1.0,6,2026-12-02
+Spurs,19,opta,misc_subs_goals,2.0,6,2026-12-02
+Spurs,19,opta,misc_subs_used,59.0,6,2026-12-02
+Spurs,19,opta,misc_yellows,22.0,6,2026-12-02
+Spurs,19,opta,possession_accuracy,88.71,6,2026-12-02
+Spurs,19,opta,possession_aerial_duel_success_perc,52.32,6,2026-12-02
+Spurs,19,opta,possession_backward_pass_perc,16.75,6,2026-12-02
+Spurs,19,opta,possession_blocks,51.0,6,2026-12-02
+Spurs,19,opta,possession_clearances,245.0,6,2026-12-02
+Spurs,19,opta,possession_final_third_passes,2246.0,6,2026-12-02
+Spurs,19,opta,possession_fwd_pass_perc,27.47,6,2026-12-02
+Spurs,19,opta,possession_ground_duel_success_perc,48.35,6,2026-12-02
+Spurs,19,opta,possession_interceptions,84.0,6,2026-12-02
+Spurs,19,opta,possession_left_pass_perc,27.24,6,2026-12-02
+Spurs,19,opta,possession_op_cross_accuracy_perc,21.32,6,2026-12-02
+Spurs,19,opta,possession_op_crosses,197.0,6,2026-12-02
+Spurs,19,opta,possession_passes,7074.0,6,2026-12-02
+Spurs,19,opta,possession_pos_perc,63.94166692097982,6,2026-12-02
+Spurs,19,opta,possession_rec,599.0,6,2026-12-02
+Spurs,19,opta,possession_right_pass_perc,28.54,6,2026-12-02
+Spurs,19,opta,possession_successful_final_third_passes,1805.0,6,2026-12-02
+Spurs,19,opta,possession_successful_final_third_passes_perc,80.37,6,2026-12-02
+Spurs,19,opta,possession_successful_long_balls_perc,45.64,6,2026-12-02
+Spurs,19,opta,possession_successful_op_crosses,42.0,6,2026-12-02
+Spurs,19,opta,possession_successful_pass,6275.0,6,2026-12-02
+Spurs,19,opta,possession_through_balls,24.0,6,2026-12-02
+Spurs,19,opta,possession_total_tackles,204.0,6,2026-12-02
+Spurs,19,opta,sequences_build_up_goals,2.0,6,2026-12-02
+Spurs,19,opta,sequences_build_ups,61.0,6,2026-12-02
+Spurs,19,opta,sequences_defensive_actions,359.0,6,2026-12-02
+Spurs,19,opta,sequences_direct_attack_goals,2.0,6,2026-12-02
+Spurs,19,opta,sequences_direct_attacks,13.0,6,2026-12-02
+Spurs,19,opta,sequences_direct_speed_for,1.63,6,2026-12-02
+Spurs,19,opta,sequences_goal_ending_high_turnovers,3.0,6,2026-12-02
+Spurs,19,opta,sequences_high_turnovers,102.0,6,2026-12-02
+Spurs,19,opta,sequences_opposition_passes,3113.0,6,2026-12-02
+Spurs,19,opta,sequences_passes_for,4.52,6,2026-12-02
+Spurs,19,opta,sequences_ppda,8.7,6,2026-12-02
+Spurs,19,opta,sequences_pressed_sequences,161.0,6,2026-12-02
+Spurs,19,opta,sequences_seq_time_for,12.23,6,2026-12-02
+Spurs,19,opta,sequences_shot_ending_high_turnovers,13.0,6,2026-12-02
+Spurs,19,opta,sequences_shot_ending_hto_perc,12.745,6,2026-12-02
+Spurs,19,opta,sequences_start_distance,44.1,6,2026-12-02
+Spurs,19,opta,sequences_ten_plus_passes,221.0,6,2026-12-02
+Sunderland,20,opta,attack_goals,8.0,56,2026-12-02
+Sunderland,20,opta,attack_goals_in_box_perc,87.5,56,2026-12-02
+Sunderland,20,opta,attack_goals_vs_xg,-8.56,56,2026-12-02
+Sunderland,20,opta,attack_misc_dfk,8.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_dfk_goals,1.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_fast_break_goals,0.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_fast_break_shots,8.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_headed_goals,0.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_headed_shots,19.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_hit_woodwork,6.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_offsides,28.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_pen_goals,3.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_pens,4.0,56,2026-12-02
+Sunderland,20,opta,attack_misc_tch_in_box,244.0,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_goals_in_box_perc,80.0,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_goals_vs_xg,-8.41,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_np_goals,5.0,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_np_shots,132.0,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_np_sot,34.0,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_shot_conv,3.7879,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_shots_in_box_perc,62.1212,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_team_np_xG,13.41,56,2026-12-02
+Sunderland,20,opta,attack_non_pen_xg_per_shot,0.102,56,2026-12-02
+Sunderland,20,opta,attack_set_piece_sp_goals,2.0,56,2026-12-02
+Sunderland,20,opta,attack_set_piece_sp_shots,56.0,56,2026-12-02
+Sunderland,20,opta,attack_set_piece_team_sp_goal_perc,25.0,56,2026-12-02
+Sunderland,20,opta,attack_set_piece_team_sp_shot_perc,41.18,56,2026-12-02
+Sunderland,20,opta,attack_set_piece_team_sp_xG,4.82,56,2026-12-02
+Sunderland,20,opta,attack_set_piece_team_sp_xg_perc,29.08,56,2026-12-02
+Sunderland,20,opta,attack_shot_conv,5.8824,56,2026-12-02
+Sunderland,20,opta,attack_shots_in_box_perc,63.235,56,2026-12-02
+Sunderland,20,opta,attack_sot,38.0,56,2026-12-02
+Sunderland,20,opta,attack_total_shots,136.0,56,2026-12-02
+Sunderland,20,opta,attack_xg,16.56,56,2026-12-02
+Sunderland,20,opta,attack_xg_per_shot,0.122,56,2026-12-02
+Sunderland,20,opta,defending_goals_against,19.0,56,2026-12-02
+Sunderland,20,opta,defending_goals_in_box_perc_against,73.6842,56,2026-12-02
+Sunderland,20,opta,defending_goals_vs_xg_conceded,0.18,56,2026-12-02
+Sunderland,20,opta,defending_misc_dfk_against,6.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_dfk_goals_against,1.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_fast_break_goals_against,2.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_fast_break_shots_against,13.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_headed_goals_against,1.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_headed_shots_against,31.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_offsides_provoked,10.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_opp_hit_woodwork,1.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_opp_tch_in_box,322.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_pen_goals_against,1.0,56,2026-12-02
+Sunderland,20,opta,defending_misc_pens_faced,1.0,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_goals_in_box_perc_against,72.2222,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_goals_vs_xg_against,-0.03,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_np_goals_against,18.0,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_np_shots_against,163.0,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_np_sot_against,48.0,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_shot_conv_against,11.0429,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_shots_in_box_perc_against,61.9632,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_team_np_xG_against,18.03,56,2026-12-02
+Sunderland,20,opta,defending_non_pen_xg_per_shot_against,0.111,56,2026-12-02
+Sunderland,20,opta,defending_set_piece_sp_goals_against,4.0,56,2026-12-02
+Sunderland,20,opta,defending_set_piece_sp_shots,52.0,56,2026-12-02
+Sunderland,20,opta,defending_set_piece_team_sp_goal_perc_against,21.05,56,2026-12-02
+Sunderland,20,opta,defending_set_piece_team_sp_shot_perc_against,31.71,56,2026-12-02
+Sunderland,20,opta,defending_set_piece_team_sp_xG_against,3.67,56,2026-12-02
+Sunderland,20,opta,defending_set_piece_team_sp_xg_perc_against,19.51,56,2026-12-02
+Sunderland,20,opta,defending_shot_conv_against,11.5854,56,2026-12-02
+Sunderland,20,opta,defending_shots_in_box_perc_against,62.1951,56,2026-12-02
+Sunderland,20,opta,defending_sot_against,49.0,56,2026-12-02
+Sunderland,20,opta,defending_total_shots_against,164.0,56,2026-12-02
+Sunderland,20,opta,defending_xg_against,18.82,56,2026-12-02
+Sunderland,20,opta,defending_xg_per_shot_against,0.115,56,2026-12-02
+Sunderland,20,opta,misc_errors_lead_to_goal,6.0,56,2026-12-02
+Sunderland,20,opta,misc_errors_lead_to_shot,15.0,56,2026-12-02
+Sunderland,20,opta,misc_fouls_lost,144.0,56,2026-12-02
+Sunderland,20,opta,misc_fouls_won,158.0,56,2026-12-02
+Sunderland,20,opta,misc_opp_reds,1.0,56,2026-12-02
+Sunderland,20,opta,misc_opp_yellows,23.0,56,2026-12-02
+Sunderland,20,opta,misc_pens_conceded,1.0,56,2026-12-02
+Sunderland,20,opta,misc_pens_won,4.0,56,2026-12-02
+Sunderland,20,opta,misc_reds,4.0,56,2026-12-02
+Sunderland,20,opta,misc_subs_goals,1.0,56,2026-12-02
+Sunderland,20,opta,misc_subs_used,41.0,56,2026-12-02
+Sunderland,20,opta,misc_yellows,22.0,56,2026-12-02
+Sunderland,20,opta,possession_accuracy,77.6,56,2026-12-02
+Sunderland,20,opta,possession_aerial_duel_success_perc,46.97,56,2026-12-02
+Sunderland,20,opta,possession_backward_pass_perc,16.65,56,2026-12-02
+Sunderland,20,opta,possession_blocks,45.0,56,2026-12-02
+Sunderland,20,opta,possession_clearances,326.0,56,2026-12-02
+Sunderland,20,opta,possession_final_third_passes,1306.0,56,2026-12-02
+Sunderland,20,opta,possession_fwd_pass_perc,37.13,56,2026-12-02
+Sunderland,20,opta,possession_ground_duel_success_perc,53.73,56,2026-12-02
+Sunderland,20,opta,possession_interceptions,105.0,56,2026-12-02
+Sunderland,20,opta,possession_left_pass_perc,24.3,56,2026-12-02
+Sunderland,20,opta,possession_op_cross_accuracy_perc,19.05,56,2026-12-02
+Sunderland,20,opta,possession_op_crosses,147.0,56,2026-12-02
+Sunderland,20,opta,possession_passes,4420.0,56,2026-12-02
+Sunderland,20,opta,possession_pos_perc,44.12500015894572,56,2026-12-02
+Sunderland,20,opta,possession_rec,537.0,56,2026-12-02
+Sunderland,20,opta,possession_right_pass_perc,21.92,56,2026-12-02
+Sunderland,20,opta,possession_successful_final_third_passes,819.0,56,2026-12-02
+Sunderland,20,opta,possession_successful_final_third_passes_perc,62.71,56,2026-12-02
+Sunderland,20,opta,possession_successful_long_balls_perc,40.34,56,2026-12-02
+Sunderland,20,opta,possession_successful_op_crosses,28.0,56,2026-12-02
+Sunderland,20,opta,possession_successful_pass,3430.0,56,2026-12-02
+Sunderland,20,opta,possession_through_balls,19.0,56,2026-12-02
+Sunderland,20,opta,possession_total_tackles,181.0,56,2026-12-02
+Sunderland,20,opta,sequences_build_up_goals,0.0,56,2026-12-02
+Sunderland,20,opta,sequences_build_ups,11.0,56,2026-12-02
+Sunderland,20,opta,sequences_defensive_actions,288.0,56,2026-12-02
+Sunderland,20,opta,sequences_direct_attack_goals,1.0,56,2026-12-02
+Sunderland,20,opta,sequences_direct_attacks,13.0,56,2026-12-02
+Sunderland,20,opta,sequences_direct_speed_for,1.73,56,2026-12-02
+Sunderland,20,opta,sequences_goal_ending_high_turnovers,0.0,56,2026-12-02
+Sunderland,20,opta,sequences_high_turnovers,68.0,56,2026-12-02
+Sunderland,20,opta,sequences_opposition_passes,3925.0,56,2026-12-02
+Sunderland,20,opta,sequences_passes_for,2.92,56,2026-12-02
+Sunderland,20,opta,sequences_ppda,13.6,56,2026-12-02
+Sunderland,20,opta,sequences_pressed_sequences,124.0,56,2026-12-02
+Sunderland,20,opta,sequences_seq_time_for,7.68,56,2026-12-02
+Sunderland,20,opta,sequences_shot_ending_high_turnovers,9.0,56,2026-12-02
+Sunderland,20,opta,sequences_shot_ending_hto_perc,13.235,56,2026-12-02
+Sunderland,20,opta,sequences_start_distance,40.5,56,2026-12-02
+Sunderland,20,opta,sequences_ten_plus_passes,67.0,56,2026-12-02
+
