@@ -1,2 +1,4 @@
 notebooks/.ipynb_checkpoints
 notebooks/training_notebook.ipynb
+training/__pycache__
+api/__pycache__
