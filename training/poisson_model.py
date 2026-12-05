@@ -152,8 +152,9 @@ def predict_exact_score(home_team, away_team, team_logs, latest_elo, home_model,
             scores.append((f"{i}-{j}", mat[i, j] * 100))
     top_scores = sorted(scores, key=lambda x: x[1], reverse=True)[:5]
 
+    print(f"\n=======================================================")
     print(f" MatchIQ Poisson Forecast: {home_team} vs {away_team}")
-  
+    print(f"=======================================================")
     print(f"Expected Goals (xG): {home_team} {exp_hg:.2f}  —  {exp_ag:.2f} {away_team}")
     print(f"1X2 Probabilities:   Home {p_1x2[2]*100:.1f}% | Draw {p_1x2[1]*100:.1f}% | Away {p_1x2[0]*100:.1f}%")
     print(f"Total Goals Market:  Over 2.5: {p_over25*100:.1f}% | Under 2.5: {(1-p_over25)*100:.1f}%")
