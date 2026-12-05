@@ -1,0 +1,8 @@
+Model,Features,Accuracy (%),Log-Loss,Macro F1
+Random Forest,Hybrid (Stats + Odds),48.68,1.0168,0.3647
+Baseline: Bookmaker Odds,Market Odds (3),48.94,1.0185,0.3671
+Random Forest,Stats-Only,49.47,1.0241,0.3677
+Logistic Regression,Stats-Only,48.94,1.0359,0.3774
+Gradient Boosting,Hybrid (Stats + Odds),48.68,1.0376,0.3829
+Logistic Regression,Hybrid (Stats + Odds),49.21,1.0389,0.4139
+Gradient Boosting,Stats-Only,47.09,1.0548,0.3561
